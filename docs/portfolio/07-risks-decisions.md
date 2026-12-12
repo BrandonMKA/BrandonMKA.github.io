@@ -42,3 +42,8 @@
 
 ## Decision/change template
 ID; date; status; context; options; decision; rationale; consequences; affected requirements/tests; approver. New decisions supersede old entries by ID. Issue template: ID; severity; observed behavior; reproduction; expected; environment/commit; owner; resolution; evidence.
+
+## Decisions added 2026-12-12
+- D-11 (owner): baseline screenshots waived; proceed with implementation. Runtime baseline remains unverified, not waived.
+- D-12 (implementation proposal): retain React/Vite/JS and existing theme toggle; use semantic tokens and system sans-serif during prototype, no additional dependencies. Final typography and visual approval remain G1 items.
+- D-13 (implementation): use native dialog for mobile navigation and retain existing routes until WP-2.2. Advanced motion remains WP-4.1.

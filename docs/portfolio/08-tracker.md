@@ -2,12 +2,12 @@
 **Version:** 1.0 | **As of:** 2026-12-12
 
 ## Current state
-Planning documentation drafted. Implementation progress: 0 of 12 work packages verified complete (see roadmap; count to be reconciled as packages change). No repository audit or code changes performed. Current live website should remain unchanged. Next action: WP-0.1 repository and content audit.
+Remote source audit complete; baseline runtime verification pending. 0 of 12 packages verified complete. Owner authorized starting foundation work and waived screenshots. Development branch redesign/v2; main and archive/v1 at 9ac1000.
 
 | Package | Status | Evidence / next action |
 |---|---|---|
-| WP-0.1 | Ready | Inspect repository, capture baseline |
-| WP-1.1 | Not started | Await G0 |
+| WP-0.1 | Review | Remote source audit and branches verified; local baseline build/lint/audit/routes pending; screenshots waived |
+| WP-1.1 | In progress | Initial tokens, shell, mobile navigation and focus foundation implemented ahead of G0 at owner request; runtime verification and G1 approval pending |
 | WP-2.1 | Not started | Await G1 and portrait |
 | WP-2.2 | Not started | Await home foundation |
 | WP-3.1 | Not started | Await G2 and approved content |
@@ -39,3 +39,10 @@ No releases yet under this redesign. Record version, date, commit, deployment UR
 
 ## Continuation prompt
 Continue the Brandon Aulac portfolio redesign using the repository's `docs/portfolio/README.md` and linked requirements, roadmap, architecture, design, risk/decision register, verification plan and tracker. Inspect the latest repository state and test evidence before changing anything. Implement the next eligible complete work package; preserve existing content and agreed design direction, keep the live site safe, and update the tracker and decisions with actual evidence. Domain is the only allowed recurring cost; assistant is deferred until foundation release. Never invent progress, claims, tests or repository state. If docs are unavailable, request the documentation package rather than guessing.
+
+## Session — 2026-12-12
+- Starting commit: 616f5e37ffa800d0b28638c35c514f1c112396ef (redesign/v2).
+- Source audit: React 19/Vite 7, React Router, existing three case studies, portrait and résumé, main-only automatic Pages deployment, basic IntersectionObserver reveals. README route/asset descriptions stale; current role absent; content review required. No existing automated test script.
+- Changes: semantic palette and typography/spacing/motion tokens, editorial navigation/footer, native mobile dialog, skip link, focus treatment, lint command, duplicate slash asset path correction. Existing routes and content preserved. No new dependencies or services.
+- Verification: remote source and tree read only; build, lint, browser, dependency audit and accessibility tests not executed in this session. No claim of pass. Original baseline can be tested on archive/v1 in separate worktree. Screenshot evidence waived by owner (D-11).
+- Next: run baseline and new branch checks; review mobile/desktop foundation; address existing lint findings; obtain visual approval before full hero. No deployment or merge.

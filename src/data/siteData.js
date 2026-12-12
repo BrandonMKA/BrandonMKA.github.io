@@ -186,7 +186,7 @@ export const projects = [
 
     github: "https://github.com/BrandonMKA/Countdown",
 
-    image: "/images//Sleep-Journal/sleep-journal-logo.png",
+    image: "/images/Sleep-Journal/sleep-journal-logo.png",
     imageClass: "sleep",
 
     galleryLayout: "sleep",

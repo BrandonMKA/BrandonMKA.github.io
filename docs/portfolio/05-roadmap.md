@@ -5,7 +5,7 @@ No fixed launch date; estimates are intentionally omitted pending audit. Each wo
 
 | Phase / package | Deliverable | Depends on | Requirements / gate |
 |---|---|---|---|
-| P0 / WP-0.1 | Audit repo, build, routes, dependencies, deployment, assets and content; capture baseline tests/screenshots; create branch | None | R-18, R-19 / G0 |
+| P0 / WP-0.1 | Audit repo, build, routes, dependencies, deployment, assets and content; record baseline tests (screenshots waived by owner); create branch | None | R-18, R-19 / G0 |
 | P1 / WP-1.1 | Design system, typography, tokens, responsive app shell, accessible components, desktop/mobile prototype | G0 | R-01,03,11,12,18 / G1 |
 | P2 / WP-2.1 | Portrait-led homepage, intro, selected work, experience highlights, capabilities, contact footer | G1, approved portrait | R-02,04,07,08 |
 | P2 / WP-2.2 | Navigation and all core routes, About/Experience/Contact/résumé | WP-2.1 | R-03,07,08,14 / G2 |
