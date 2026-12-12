@@ -35,7 +35,7 @@ const milestones = [
     year: "Today",
     title: "Building What’s Next",
     description:
-      "Seeking full-time opportunities across software engineering, data, analytics, and business technology.",
+      "Working in actuarial data and continuing to develop my skills in data engineering and technology.",
   },
 ];
 

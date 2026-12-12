@@ -6,6 +6,8 @@ import ThemeToggle from "./ThemeToggle";
 const navItems = [
   { to: "/", label: "Home", end: true },
   { to: "/projects", label: "Work" },
+  { to: "/about", label: "About" },
+  { to: "/experience", label: "Experience" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -16,7 +18,7 @@ function NavigationLinks({ onNavigate }) {
         className={({ isActive }) => isActive ? "navLink active" : "navLink"}
         onClick={onNavigate}>{item.label}</NavLink>
     ))}
-    <a href={contact.resume} className="navLink" target="_blank" rel="noreferrer" onClick={onNavigate}>Résumé <span aria-hidden="true">↗</span></a>
+    <NavLink to="/resume" className="navLink" onClick={onNavigate}>Résumé</NavLink>
   </>;
 }
 
@@ -63,7 +65,7 @@ export default function Layout() {
       <div className="editorialFooterInner">
         <p className="footerEyebrow">Get in touch</p>
         <div className="footerHeadline">
-          <h2>Let's connect.</h2>
+          <h2>Let&apos;s connect.</h2>
           <NavLink to="/contact" className="circleAction">Contact <span aria-hidden="true">↗</span></NavLink>
         </div>
         <div className="footerLinks">

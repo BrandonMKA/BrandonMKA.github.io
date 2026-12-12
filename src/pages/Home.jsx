@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { contact, experience, projects, skills } from "../data/siteData";
+import { profile } from "../data/profile";
 import Reveal from "../components/Reveal";
 import JourneyTimeline from "../components/JourneyTimeline";
 
@@ -36,15 +37,15 @@ export default function Home() {
           <Reveal className="homeIntroMain">
             <h2>I enjoy solving problems where technology and data meet.</h2>
             <div className="homeIntroDetails">
-              <p>I'm Brandon, a Computer Science and Engineering graduate working across data, software, automation and cloud technology. I enjoy making complex workflows simpler and building tools that are useful in the real world.</p>
-              <Link to="/contact" className="circleAction introCircle">Get to know me <span aria-hidden="true">↗</span></Link>
+              <p>I&apos;m Brandon, a Computer Science and Engineering graduate and {profile.currentRole} at {profile.currentCompany}. I enjoy making complex workflows simpler and building tools that are useful in the real world.</p>
+              <Link to="/about" className="circleAction introCircle">Get to know me <span aria-hidden="true">↗</span></Link>
             </div>
           </Reveal>
         </section>
 
         <section className="editorialSection homeSelected" aria-labelledby="selected-work">
           <p className="editorialIndex">02 / Selected work</p>
-          <Reveal><h2 id="selected-work" className="editorialHeading">Things I've built.</h2></Reveal>
+          <Reveal><h2 id="selected-work" className="editorialHeading">Things I&apos;ve built.</h2></Reveal>
           <div className="editorialWorkList">
             {featured.map((project, index) => (
               <article className="editorialWorkItem" key={project.slug}>
@@ -66,6 +67,7 @@ export default function Home() {
           <div className="experienceEditorialGrid">
             <div className="impactFeature"><span>Selected achievement</span><strong>40%</strong><p>Improvement to an enterprise PowerShell automation workflow.</p></div>
             <div className="experienceEditorialList">
+              <article className="experienceEditorialItem"><p>{profile.currentDates}</p><h3>{profile.currentRole}</h3><span>{profile.currentCompany}</span><p>{profile.currentSummary}</p></article>
               {experience.map(item => (
                 <article key={item.role} className="experienceEditorialItem">
                   <p>{item.dates}</p><h3>{item.role}</h3><span>{item.company}</span><p>{item.summary}</p>
@@ -74,7 +76,7 @@ export default function Home() {
             </div>
           </div>
           <details className="journeyDetails"><summary>Explore my journey</summary><JourneyTimeline /></details>
-          <div className="editorialSectionEnd"><a className="secondaryButton" href={contact.resume} target="_blank" rel="noreferrer">View résumé ↗</a></div>
+          <div className="editorialSectionEnd"><Link className="secondaryButton" to="/experience">Full experience ↗</Link></div>
         </section>
 
         <section className="editorialSection homeCapabilities" aria-labelledby="capabilities-heading">

@@ -29,3 +29,6 @@ Project slug, title, summary, category, status, dates, role, stack, motivation, 
 
 ## Asset acceptance
 Local optimized AVIF/WebP where supported with suitable fallback; responsive sizes and explicit dimensions; alt text; copyright/license checked; no stock substitute for personal portrait; no screenshot presented as real if illustrative. Keep originals private if metadata or sensitive content exists. Review EXIF and redact data before publication. Ensure fonts licensed for self-hosting.
+
+## Core pages draft content
+`src/data/profile.js` contains candidate current-role information and existing public interests/education. Owner must verify title, dates, duties, degree wording and portrait rights. The existing PDF is not updated and may omit the current role; replace with owner-approved PDF before release. No Digital Scrapbook entry is published yet.

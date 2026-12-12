@@ -9,7 +9,7 @@ Remote source audit complete; baseline runtime verification pending. 0 of 12 pac
 | WP-0.1 | Review | Remote source audit and branches verified; local baseline build/lint/audit/routes pending; screenshots waived |
 | WP-1.1 | In progress | Initial tokens, shell, mobile navigation and focus foundation implemented ahead of G0 at owner request; runtime verification and G1 approval pending |
 | WP-2.1 | In progress | Portrait-led homepage prototype implemented at owner direction; existing portrait provisional, visual and runtime checks pending |
-| WP-2.2 | Not started | Await home foundation |
+| WP-2.2 | In progress | Core routes, editorial pages and navigation implemented; owner review and runtime verification pending |
 | WP-3.1 | Not started | Await G2 and approved content |
 | WP-4.1 | Not started | Await G3 |
 | WP-5.1 | Not started | Await G4 |
@@ -63,3 +63,10 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Existing headshot is provisional; no image modification or new assets. Existing public experience records preserved pending current-role/title and résumé review. Intro CTA temporarily routes to Contact until About exists. Static name and thumbnail hover are preliminary; marquee, parallax and pointer previews deferred to WP-4.1.
 - Verification: source review only; local lint, build, route, desktop/mobile and reduced-motion checks outstanding. No new dependencies, no deployment, no gate closure.
 - Next: verify prototype and portrait, then WP-2.2 core pages and navigation.
+
+## Core pages implementation — 2026-12-12
+- Starting commit: 082468fe8e8805261ddf67640ae6719ba8f47009. Owner requested next work; previous lint/build/visual gates still not confirmed.
+- Added About, Experience and Resume routes, redesigned Contact, extended responsive navigation, connected homepage CTAs, updated journey language and README. Centralized draft current professional profile in src/data/profile.js; existing historical records and local PDF retained.
+- Current role/date and responsibilities are draft content based on previously supplied career information, not independently verified. Owner must approve exact role, dates, public wording and refreshed résumé before release. Existing portrait reused provisionally; no extra photos added.
+- Verification: source review only; lint, build, routes, PDF preview/fallback, desktop/mobile and keyboard behavior pending. No new dependencies or paid services. No release or gate closure.
+- Next: verify core routes and proceed to WP-3.1 portfolio catalog/case studies at owner direction.

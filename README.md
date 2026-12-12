@@ -9,13 +9,15 @@ A multi-page React portfolio built with Vite and React Router.
 - `/projects/ai-procurement` — Procurement case study
 - `/projects/sleep-journal` — Sleep Journal case study
 - `/projects/f1-analysis` — Formula 1 case study
-- `/resume` — Online résumé
+- `/about` — Personal introduction and education
+- `/experience` — Professional history and capabilities
+- `/resume` — Résumé PDF preview and download
 - `/contact` — Contact links
 
 ## Setup
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -27,10 +29,10 @@ Add these files to `public`:
 public/
 ├── Resume_Brandon_Aulac.pdf
 └── images/
-    └── headshot.jpg
+    └── headshot.png
 ```
 
-The included SVG files are visual placeholders. Replace them with real project screenshots whenever possible while keeping the same filenames, or update the paths in `src/data/siteData.js`.
+Existing project images and portrait are local assets. Review their public-use permissions before release.
 
 ## GitHub Pages
 
@@ -54,6 +56,16 @@ Most text, project information, skills, and links are stored in:
 
 ```text
 src/data/siteData.js
+src/data/profile.js
 ```
 
 Update that file instead of editing each page separately.
+
+## Verification
+
+```bash
+npm run lint
+npm run build
+```
+
+Development roadmap and release gates: [docs/portfolio/README.md](docs/portfolio/README.md).
