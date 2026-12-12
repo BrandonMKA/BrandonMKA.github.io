@@ -11,7 +11,7 @@ Remote source audit complete; baseline runtime verification pending. 0 of 13 pac
 | WP-2.1 | In progress | Portrait-led homepage prototype implemented at owner direction; existing portrait provisional, visual and runtime checks pending |
 | WP-2.2 | In progress | Core routes, editorial pages and navigation implemented; owner review and runtime verification pending |
 | WP-2.3 | Review | Refined hero, navigation and page styling committed; owner visual acceptance and runtime checks pending |
-| WP-3.1 | Not started | Await G2/G2a and approved content |
+| WP-3.1 | Review | Catalog and three case studies implemented; content approval, G2/G2a and runtime checks outstanding |
 | WP-4.1 | Not started | Await G3 |
 | WP-5.1 | Not started | Await G4 |
 | WP-5.2 | Not started | Await QA |
@@ -78,3 +78,10 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Design decision: use system/Helvetica stack provisionally and an intentional rectangular photo composition rather than pretending existing headshot is a transparent cutout. New high-resolution portrait and self-hosted licensed font remain approval items. Full motion effects remain WP-4.1.
 - Verification: source review only; actual browser layout, local lint/build, accessibility, reduced motion and owner visual approval not verified. G2a remains open. No production change.
 - Next: owner reviews refined design before further expansion; WP-3.1 follows acceptance.
+
+## Project portfolio overhaul — 2026-12-12
+- Starting commit: 5a40aaea6f8ef4b4fc8c66cf6b51c75b49e8bf1c. Owner requested next package; no explicit G2a approval or clean build/lint evidence supplied. Proceed with reversible development only, no gate closure.
+- Replaced project catalog with responsive list/grid and category controls, counts, accessible pressed states and empty state. Added reusable WorkPreview, presentation metadata, screenshot-led case study template, conceptual workflow illustrations, section navigation, linked galleries and next-project navigation. Existing slugs, project facts and links retained.
+- Three existing projects only; Digital Scrapbook deferred pending approved public content. Workflow diagrams explicitly conceptual; no new measured outcomes claimed. Existing screenshots require permission/privacy review and captions require owner verification. No dependencies or paid services added.
+- Verification: source review only; local lint/build, direct links, filters, list/grid, gallery assets, responsive and accessibility checks pending. No production changes.
+- Next: WP-4.1 motion development, with accumulated review gates still open.

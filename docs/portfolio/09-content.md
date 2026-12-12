@@ -32,3 +32,6 @@ Local optimized AVIF/WebP where supported with suitable fallback; responsive siz
 
 ## Core pages draft content
 `src/data/profile.js` contains candidate current-role information and existing public interests/education. Owner must verify title, dates, duties, degree wording and portrait rights. The existing PDF is not updated and may omit the current role; replace with owner-approved PDF before release. No Digital Scrapbook entry is published yet.
+
+## WP-3.1 inventory update
+Three existing case studies migrated: ai-procurement, sleep-journal, f1-analysis. Existing local images preserved; sleep journal cover now uses the interface screenshot rather than logo in the catalog/case study. Presentation captions and conceptual flows live in src/data/projectPresentation.js. Verify accuracy, image contents and rights before release. Digital Scrapbook remains unpublished.

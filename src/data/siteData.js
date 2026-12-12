@@ -62,7 +62,7 @@ export const projects = [
     featured: true,
     category: "Software",
     type: "Desktop Application",
-    title: " Enterprise Procurement Automation Platform",
+    title: "Enterprise Procurement Automation Platform",
     client: "Senior Design Project for TE Connectivity",
 
     shortDescription:
