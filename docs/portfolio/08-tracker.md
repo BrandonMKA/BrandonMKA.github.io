@@ -51,3 +51,8 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Owner ran lint locally: ESLint 9.39.5 aborted loading config at reactHooks.configs.flat.recommended (TypeError). Lockfile pins react-hooks 5.2.0.
 - Fix commit 52d9c1e: register hooks plugin and rules explicitly; capitalized/underscore variable exemption for JSX (does not detect all unused capitalized identifiers). No dependency changes.
 - Status: fix committed, rerun pending. Build result not supplied. WP-0.1 and WP-1.1 remain unverified; no release.
+
+## Lint follow-up — 2026-12-12
+- Owner rerun: config now loads; two errors (Reveal JSX component parameter unused; ThemeContext mixed exports), zero warnings.
+- Remediation: apply existing JSX naming convention to arguments as well as variables; extract shared context and hook into theme.js; provider module exports only component, update consumer. No dependencies changed. Capitalized argument exemption is a temporary limitation of current JSX lint setup.
+- Verification pending: npm run lint and npm run build on updated branch. No gate closed.

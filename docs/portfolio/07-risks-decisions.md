@@ -47,3 +47,6 @@ ID; date; status; context; options; decision; rationale; consequences; affected 
 - D-11 (owner): baseline screenshots waived; proceed with implementation. Runtime baseline remains unverified, not waived.
 - D-12 (implementation proposal): retain React/Vite/JS and existing theme toggle; use semantic tokens and system sans-serif during prototype, no additional dependencies. Final typography and visual approval remain G1 items.
 - D-13 (implementation): use native dialog for mobile navigation and retain existing routes until WP-2.2. Advanced motion remains WP-4.1.
+
+## Verification issue — I-01
+ESLint configuration load failure resolved in owner rerun; remaining two lint findings addressed by argument naming exemption and context/provider separation. Await clean lint/build evidence. No dependency changes.

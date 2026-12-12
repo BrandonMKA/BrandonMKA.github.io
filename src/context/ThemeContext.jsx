@@ -1,12 +1,10 @@
 import {
-  createContext,
-  useContext,
   useEffect,
   useMemo,
   useState,
 } from "react";
 
-const ThemeContext = createContext(null);
+import { ThemeContext } from "./theme.js";
 
 function getInitialTheme() {
   const savedTheme = localStorage.getItem("portfolio-theme");
@@ -43,14 +41,4 @@ export function ThemeProvider({ children }) {
       {children}
     </ThemeContext.Provider>
   );
-}
-
-export function useTheme() {
-  const context = useContext(ThemeContext);
-
-  if (!context) {
-    throw new Error("useTheme must be used inside ThemeProvider.");
-  }
-
-  return context;
 }
