@@ -1,0 +1,44 @@
+# 07 — Risk, decision and issue registers
+**Version:** 1.0 | **Status:** initial baseline
+
+## Decisions
+| ID | Status | Decision / rationale |
+|---|---|---|
+| D-01 | User direction | Dennis Snellenberg-inspired professional cinematic design, original implementation |
+| D-02 | User direction | Personal portrait and broad professional identity; data engineering is future direction |
+| D-03 | User direction | Data engineering visuals only when relevant to project |
+| D-04 | User direction | Optional chatbot after foundational work |
+| D-05 | User direction | Domain is only permitted recurring expense |
+| D-06 | Proposed | Cloudflare Pages hosting, GitHub source retained; independent public access |
+| D-07 | Proposed | Charcoal/stone/off-white/blue palette and editorial typography |
+| D-08 | Proposed | Local search first, free AI behind Worker if verified; fail closed on quota |
+| D-09 | Proposed | Keep current framework if audit supports; choose motion stack after prototype |
+| D-10 | Proposed | Repo Markdown as source of truth; work-package tracking and release gates |
+
+## Risk register
+| Risk | Likelihood / impact | Mitigation | Owner |
+|---|---|---|---|
+| RK-01 Motion harms performance or accessibility | M/H | Budget, reduced motion, progressive enhancement, mobile tests | Developer |
+| RK-02 Portrait or content delayed | M/M | Prototype placeholders only; request assets early; gate final publication | Owner |
+| RK-03 Corporate firewall blocks domain or dependencies | M/H | Independent host, local assets, restricted-network tests; no guarantee | Developer |
+| RK-04 Free provider changes limits or bills | M/H | Verify terms, no paid plan, hard cap, local fallback/disable | Owner/developer |
+| RK-05 Confidential employer content or inaccurate claims | M/H | Owner review, sanitized examples, no private datasets | Owner |
+| RK-06 Broken routes or DNS during migration | M/H | Preview, backup, direct-link tests, rollback | Developer |
+| RK-07 Scope creep and fragmented implementation | M/M | Work packages, gates, change control | Owner/developer |
+| RK-08 Chatbot hallucination, abuse or leakage | H/H | Grounded corpus, limits, injection tests, safe refusal, no secrets | Developer |
+| RK-09 Domain unavailable or expensive renewal | M/M | Check availability and renewal quote; owner selects alternatives | Owner |
+| RK-10 Copying reference design too closely | M/M | Original layouts, assets, wording and code | Developer |
+
+## Open questions / issues
+| ID | Status | Question / action | Needed by |
+|---|---|---|---|
+| Q-01 | Open | Confirm repo framework, branch, CI, routes, current live content | G0 |
+| Q-02 | Open | Provide approved portrait and any additional photos | G1/G2 |
+| Q-03 | Open | Confirm exact professional title, project list, dates, metrics, public links | G3 |
+| Q-04 | Open | Confirm domain availability, registrar, registration/renewal price | G5/G6 |
+| Q-05 | Open | Confirm Cloudflare account/free terms and deployment setup | G5 |
+| Q-06 | Deferred | Decide assistant model/provider, limits, privacy and quota mechanism | G7 |
+| Q-07 | Open | Finalize typography, palette, contact/location wording | G1 |
+
+## Decision/change template
+ID; date; status; context; options; decision; rationale; consequences; affected requirements/tests; approver. New decisions supersede old entries by ID. Issue template: ID; severity; observed behavior; reproduction; expected; environment/commit; owner; resolution; evidence.

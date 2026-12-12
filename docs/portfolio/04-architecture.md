@@ -1,0 +1,19 @@
+# 04 — Technical architecture and cost policy
+**Version:** 1.0 | **Status:** proposed; repository audit required
+
+## Foundation
+Repository: BrandonMKA/BrandonMKA.github.io. Prior discussion identified React/Vite, but audit must confirm actual dependencies, routes, build scripts, deployment and assets. Prefer retaining working architecture. Proposed component layers: app shell/routing; shared design tokens; accessible controls; motion primitives; page templates; typed or validated content records; local assets. Prefer CSS and one animation library first (Motion or GSAP after prototype), add dependencies only with measured need. No WebGL requirement.
+
+## Deployment topology
+GitHub source → CI checks → Cloudflare Pages preview → approved production build → custom HTTPS domain. Cloudflare Pages is the proposed independent host; verify free plan and repository integration before adopting. Domain and DNS managed by owner. Direct routes must resolve or serve a correct 404 as intended. Preserve old URLs via supported redirects where practical. Core photos, project media, résumé, fonts and bundles are served from the portfolio domain. GitHub links are optional external navigation. Corporate access cannot be guaranteed; test from restricted environments when available.
+
+## Cost guardrails
+Only standard domain registration and renewal are permitted recurring costs. Domain purchase and registrar require explicit owner approval; availability and renewal quote unknown. Hosting, DNS, TLS, CI, analytics (optional), assistant API and bot protection must remain free. Do not attach billing for automatic usage charges or enable paid upgrades; verify actual account settings and free-tier terms. If a service cannot enforce zero spend, do not deploy it. Record annual domain receipt and renewal date separately, never payment details. No assumed numeric free-tier quotas.
+
+## Later assistant architecture (after foundation release)
+Browser chat UI → same-origin endpoint or explicitly allowed Worker endpoint → input validation/abuse controls → public knowledge retrieval → optional Groq free-tier model → validated response with source links. Local static search is the deterministic fallback and may ship first. Proposed knowledge format: JSON/Markdown generated from approved public site content, with document ID, title, canonical URL, topic, text and revision. Start with keyword search or small indexed corpus; no vector database unless evaluation demonstrates need and free operation is assured.
+
+Worker secrets hold provider keys; browser never sees them. Limit request body, question length, conversation context, output tokens, per-client and global daily requests; validate source URLs from an allowlist. Enforce provider quota and atomic hard global cap using a verified free-compatible mechanism; if unavailable, disable AI and use local search. Bot protection may use Turnstile; origin checks alone are not abuse protection. No unrestricted tools, external browsing, or write actions. Treat retrieved text and user input as untrusted; test injection and unsupported claims. Provide privacy notice about provider processing; avoid logging raw questions by default; retain minimal aggregated metrics only if needed. Failure, timeout, quota or disabled service must leave site usable and present fallback.
+
+## Engineering controls
+Branch-based changes, lockfile, reproducible builds, lint/type checks when available, unit and browser tests. Secrets excluded from repo. Dependency review and security headers (CSP tested against actual assets; frame restrictions, referrer policy, content-type protection). Avoid confidential employer examples. Document release commit, environment configuration, deployment and rollback. Revisit free-provider availability at assistant gate rather than committing to unverified terms now.
