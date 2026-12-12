@@ -8,27 +8,23 @@ export default function Home() {
   const featured = projects.filter(project => project.featured);
   return (
     <main className="editorialHome">
-      <section className="portraitHero" aria-labelledby="hero-name">
-        <div className="portraitHeroTop">
-          <span>Independent portfolio / 01</span>
-          <span>Connecticut, USA</span>
-        </div>
-        <div className="portraitHeroBody">
-          <div className="portraitHeroIntro">
-            <span className="heroArrow" aria-hidden="true">↘</span>
-            <p>Data, software<br />&amp; technology.</p>
-            <Link className="heroWorkLink" to="/projects">Explore my work <span aria-hidden="true">↗</span></Link>
+      <section className="portraitHero heroV3" aria-labelledby="hero-name">
+        <div className="heroV3Inner">
+          <div className="heroV3Identity">
+            <p className="heroV3Kicker"><span aria-hidden="true" /> Independent portfolio · Connecticut</p>
+            <h1 id="hero-name" className="heroV3Name"><span>Brandon</span><span>Aulac<span className="heroV3Dot">.</span></span></h1>
+            <p className="heroV3Descriptor">Data &amp; technology professional.<br />Curious by nature, practical by design.</p>
+            <Link className="heroV3Work" to="/projects">Explore my work <span aria-hidden="true">↗</span></Link>
           </div>
-          <figure className="heroPhotograph">
+          <figure className="heroV3Portrait">
             <img src="/images/headshot.png" alt="Brandon Aulac" fetchPriority="high" />
+            <figcaption><span>BA / 01</span><span>Personal portfolio</span></figcaption>
           </figure>
-          <div className="portraitHeroAside">
-            <p>Building practical solutions.<br />Always learning what comes next.</p>
-            <a href={contact.resume} target="_blank" rel="noreferrer">Résumé <span aria-hidden="true">↗</span></a>
-          </div>
         </div>
-        <h1 id="hero-name" className="heroName">Brandon Aulac<span aria-hidden="true">.</span></h1>
-        <div className="portraitHeroBottom"><span>Personal portfolio</span><a href="#introduction">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+        <div className="heroV3Bottom">
+          <span>{profile.currentRole} · {profile.currentCompany}</span>
+          <a href="#introduction">Discover more <span aria-hidden="true">↓</span></a>
+        </div>
       </section>
 
       <div className="homeEditorialContainer">
@@ -44,15 +40,15 @@ export default function Home() {
         </section>
 
         <section className="editorialSection homeSelected" aria-labelledby="selected-work">
-          <p className="editorialIndex">02 / Selected work</p>
+          <div className="sectionTopline"><p className="editorialIndex">02 / Selected work</p><span>Software · Cloud · Data</span></div>
           <Reveal><h2 id="selected-work" className="editorialHeading">Things I&apos;ve built.</h2></Reveal>
           <div className="editorialWorkList">
             {featured.map((project, index) => (
               <article className="editorialWorkItem" key={project.slug}>
                 <Link className="editorialWorkLink" to={`/projects/${project.slug}`}>
                   <span className="workIndex">{String(index + 1).padStart(2, "0")}</span>
-                  <div className="workText"><h3>{project.title.trim()}</h3><p>{project.type}</p></div>
-                  <div className="workThumbnail"><img src={project.image} alt="" loading="lazy" /></div>
+                  <div className="workText"><h3>{project.title.trim()}</h3><p>{project.type} <span aria-hidden="true">·</span> {project.category}</p></div>
+                  <div className={`workThumbnail workThumbnail--${project.slug}`}><img src={project.image} alt="" loading="lazy" /></div>
                   <span className="workArrow" aria-hidden="true">↗</span>
                 </Link>
               </article>
@@ -65,7 +61,7 @@ export default function Home() {
           <p className="editorialIndex">03 / Experience</p>
           <Reveal><h2 id="experience-heading" className="editorialHeading">Work that shaped me.</h2></Reveal>
           <div className="experienceEditorialGrid">
-            <div className="impactFeature"><span>Selected achievement</span><strong>40%</strong><p>Improvement to an enterprise PowerShell automation workflow.</p></div>
+            <div className="impactFeature"><span>Selected achievement / 01</span><strong>40<span>%</span></strong><p>Improvement to an enterprise PowerShell automation workflow.</p><Link to="/experience">Explore my experience ↗</Link></div>
             <div className="experienceEditorialList">
               <article className="experienceEditorialItem"><p>{profile.currentDates}</p><h3>{profile.currentRole}</h3><span>{profile.currentCompany}</span><p>{profile.currentSummary}</p></article>
               {experience.map(item => (

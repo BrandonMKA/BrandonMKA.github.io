@@ -38,27 +38,27 @@ export default function Layout() {
   };
   return <>
     <a className="skipLink" href="#main-content" onClick={focusContent}>Skip to content</a>
-    <header className="siteHeader">
+    <header className="siteHeader refinedHeader">
       <nav className="navbar" aria-label="Primary navigation">
         <NavLink className="brand" to="/">
           <span className="brandName">Brandon Aulac <span aria-hidden="true">©</span></span>
           <span className="brandRole">Data · Software · Technology</span>
         </NavLink>
-        <div className="navLinks desktopNavigation"><NavigationLinks /><ThemeToggle /></div>
+        <div className="navLinks desktopNavigation"><NavLink className="navLink" to="/projects">Work</NavLink><NavLink className="navLink" to="/about">About</NavLink><NavLink className="navLink" to="/contact">Contact</NavLink></div>
         <button ref={trigger} className="menuTrigger" type="button" aria-haspopup="dialog"
           aria-controls="mobile-navigation" onClick={() => dialog.current?.showModal()}>
-          Menu <span aria-hidden="true">☰</span>
+          <span className="menuTriggerLabel">Menu</span><span className="menuGlyph" aria-hidden="true"><i /><i /></span>
         </button>
       </nav>
     </header>
-    <dialog id="mobile-navigation" className="mobileNavigation" ref={dialog}
+    <dialog id="mobile-navigation" className="mobileNavigation refinedMenu" ref={dialog}
       aria-labelledby="mobile-navigation-title" onClose={() => trigger.current?.focus()}>
       <div className="mobileNavigationTop">
         <h2 id="mobile-navigation-title">Navigation</h2>
         <button type="button" className="menuClose" onClick={closeMenu}>Close <span aria-hidden="true">×</span></button>
       </div>
       <nav aria-label="Mobile navigation"><NavigationLinks onNavigate={closeMenu} /></nav>
-      <ThemeToggle />
+      <div className="menuUtility"><ThemeToggle /><a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={contact.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
     </dialog>
     <div id="main-content"><Outlet /></div>
     <footer className="editorialFooter">

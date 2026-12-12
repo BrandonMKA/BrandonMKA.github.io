@@ -2,7 +2,7 @@
 **Version:** 1.0 | **As of:** 2026-12-12
 
 ## Current state
-Remote source audit complete; baseline runtime verification pending. 0 of 12 packages verified complete. Owner authorized starting foundation work and waived screenshots. Development branch redesign/v2; main and archive/v1 at 9ac1000.
+Remote source audit complete; baseline runtime verification pending. 0 of 13 packages verified complete. Owner authorized starting foundation work and waived screenshots. Development branch redesign/v2; main and archive/v1 at 9ac1000.
 
 | Package | Status | Evidence / next action |
 |---|---|---|
@@ -10,7 +10,8 @@ Remote source audit complete; baseline runtime verification pending. 0 of 12 pac
 | WP-1.1 | In progress | Initial tokens, shell, mobile navigation and focus foundation implemented ahead of G0 at owner request; runtime verification and G1 approval pending |
 | WP-2.1 | In progress | Portrait-led homepage prototype implemented at owner direction; existing portrait provisional, visual and runtime checks pending |
 | WP-2.2 | In progress | Core routes, editorial pages and navigation implemented; owner review and runtime verification pending |
-| WP-3.1 | Not started | Await G2 and approved content |
+| WP-2.3 | Review | Refined hero, navigation and page styling committed; owner visual acceptance and runtime checks pending |
+| WP-3.1 | Not started | Await G2/G2a and approved content |
 | WP-4.1 | Not started | Await G3 |
 | WP-5.1 | Not started | Await G4 |
 | WP-5.2 | Not started | Await QA |
@@ -70,3 +71,10 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Current role/date and responsibilities are draft content based on previously supplied career information, not independently verified. Owner must approve exact role, dates, public wording and refreshed résumé before release. Existing portrait reused provisionally; no extra photos added.
 - Verification: source review only; lint, build, routes, PDF preview/fallback, desktop/mobile and keyboard behavior pending. No new dependencies or paid services. No release or gate closure.
 - Next: verify core routes and proceed to WP-3.1 portfolio catalog/case studies at owner direction.
+
+## Visual refinement — 2026-12-12
+- Starting commit: c5a3524f2ceac9f54a584255046c6e6301a0e197. Owner reported dissatisfaction with current look and requested next visual refinement package. Added WP-2.3 and G2a to roadmap.
+- Replaced three-column hero with a dark, asymmetric editorial composition, stacked name, prominent existing portrait, single work CTA and current-role strip. Simplified desktop navigation and added persistent menu trigger with full route access; redesigned dialog in dark theme. Refined selected work imagery, typography, spacing, impact panel and inner-page styling. No external font downloads, image fabrication, new dependencies or paid services.
+- Design decision: use system/Helvetica stack provisionally and an intentional rectangular photo composition rather than pretending existing headshot is a transparent cutout. New high-resolution portrait and self-hosted licensed font remain approval items. Full motion effects remain WP-4.1.
+- Verification: source review only; actual browser layout, local lint/build, accessibility, reduced motion and owner visual approval not verified. G2a remains open. No production change.
+- Next: owner reviews refined design before further expansion; WP-3.1 follows acceptance.

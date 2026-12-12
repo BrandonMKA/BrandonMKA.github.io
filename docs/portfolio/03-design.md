@@ -40,3 +40,6 @@ Avoid scroll hijacking, custom cursors that hide the native pointer, constant mo
 
 ## Approval assets
 Before hero implementation: owner provides high-resolution portrait and approves cropping, color treatment, alt text and public use. Before case studies: verify existing assets and permission to publish. Stock portraits and mockups are only prototype placeholders, never final personal imagery. Owner approves visual prototype and representative mobile layout at Gate G1.
+
+## WP-2.3 visual revision (provisional)
+Dark charcoal hero with asymmetrical stacked name and prominent real portrait, concise descriptor and work CTA, compact rounded desktop navigation and full menu on every viewport. Paper/ink content sections, larger project image treatments and restrained blue accent. System/Helvetica typography provisional until a licensed self-hosted font is selected. Do not imply transparent portrait integration until an appropriate asset is supplied. G2a requires owner review of actual desktop/mobile render.

@@ -52,3 +52,6 @@ ID; date; status; context; options; decision; rationale; consequences; affected 
 ESLint configuration load failure resolved in owner rerun; remaining two lint findings addressed by argument naming exemption and context/provider separation. Await clean lint/build evidence. No dependency changes.
 
 - D-14 (provisional): use existing headshot in editorial homepage prototype pending owner approval; no external image or paid font. G1/G2 remain open. Static hero name pending motion package.
+
+## D-15 — Visual refinement
+Owner reported dissatisfaction after core-page prototype; insert WP-2.3 / G2a before case studies. Use dark editorial hero and minimal desktop navigation with full menu access, no external font service. Existing portrait provisional; design acceptance pending. No change to cost ceiling or chatbot sequencing.
