@@ -58,3 +58,6 @@ Owner reported dissatisfaction after core-page prototype; insert WP-2.3 / G2a be
 
 ## D-16 — Motion implementation
 Use native CSS animations, IntersectionObserver and requestAnimationFrame instead of adding an animation library. Route arrival overlay is nonblocking; persistent marquee has pause control; pointer effects require fine mouse input and reduced-motion preference. Validate actual performance and motion behavior at G4/G5.
+
+## D-17 — Welcome pacing
+Owner requested longer, seamless welcome; use 3.8s coordinated first-homepage sequence with immediate skip and reduced-motion bypass. Supersedes original short welcome timing; no change to cost ceiling. Visual review pending.

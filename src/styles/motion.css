@@ -2,11 +2,6 @@
 .magneticLink { position:relative; }
 .magneticContent { display:grid; place-items:center; gap:4px; transform:translate(var(--magnet-x,0px),var(--magnet-y,0px)); transition:transform 180ms var(--ease-editorial); }
 .heroV3Portrait { transform:translateY(var(--portrait-shift,0px)); }
-.heroV3Name > span { animation:heroLineIn 720ms var(--ease-editorial) both; }
-.heroV3Name > span:nth-child(2) { animation-delay:90ms; }
-.heroV3Descriptor,.heroV3Work { animation:heroTextIn 620ms 150ms var(--ease-editorial) both; }
-@keyframes heroLineIn { from { transform:translateY(20px); opacity:.35; } to { transform:none;opacity:1; } }
-@keyframes heroTextIn { from { transform:translateY(12px); } to { transform:none; } }
 .nameMarqueeBand { position:relative; background:#222323; color:#f5f5f3; padding:14px 0 52px; overflow:hidden; border-top:1px solid #555; }
 .nameMarqueeWindow { overflow:hidden; }
 .nameMarqueeTrack { display:flex; width:max-content; animation:nameLoop 32s linear infinite; }
@@ -19,9 +14,6 @@
 .routeStage { position:relative; }
 .routeArrival { position:fixed; inset:0; z-index:60; pointer-events:none; background:var(--text-strong); border-radius:0 0 48% 48% / 0 0 16% 16%; animation:routeSweep 480ms var(--ease-editorial) forwards; }
 @keyframes routeSweep { from { transform:translateY(-12%); opacity:.9; } to { transform:translateY(-115%); opacity:0; visibility:hidden; } }
-.welcomeMark { position:fixed; inset:0; z-index:65; pointer-events:none; display:grid; place-items:center; background:#171717; color:#f5f5f3; font-family:var(--font-display); font-size:clamp(3rem,8vw,8rem); letter-spacing:-.07em; animation:welcomeExit 850ms var(--ease-editorial) forwards; }
-.welcomeDot { color:#a6b3ff; }
-@keyframes welcomeExit { 0%,30% { opacity:1;transform:none; } 100% { opacity:0;transform:translateY(-100%);visibility:hidden; } }
 .refinedMenu[open] { animation:menuSlide 360ms var(--ease-editorial) both; }
 .refinedMenu[open]::backdrop { animation:menuBackdrop 280ms ease both; }
 .refinedMenu[open] .navLink { animation:menuLinkIn 320ms var(--ease-editorial) both; }
@@ -43,6 +35,50 @@
 .revealVisible { animation:sectionArrival 650ms var(--ease-editorial) both; animation-delay:var(--reveal-delay,0ms); }
 @keyframes sectionArrival { from { transform:translateY(16px); } to { transform:none; } }
 @media(prefers-reduced-motion:reduce) {
-  .welcomeMark,.routeArrival,.nameMarqueeBand,.floatingPreview { display:none!important; }
+  .welcomeSequence,.routeArrival,.nameMarqueeBand,.floatingPreview { display:none!important; }
   .magneticContent,.heroV3Portrait,.refinedMenu[open],.refinedMenu[open] .navLink,.catalogItem,.revealVisible,.heroV3Name>span,.heroV3Descriptor,.heroV3Work { animation:none!important;transform:none!important;opacity:1!important; }
+}
+
+/* Cinematic first-visit sequence: one shared timeline, no competing initial route sweep. */
+.welcomeSequence { position:fixed; inset:0; z-index:65; pointer-events:none; }
+.welcomeCurtain { position:absolute; inset:0 0 auto; height:112%; background:#171717; color:#f5f5f3; border-radius:0 0 48% 48% / 0 0 10% 10%; animation:introCurtain 3800ms linear both; }
+.welcomeFrame { height:89.2857%; display:grid; grid-template-rows:auto 1fr auto; padding:clamp(24px,5vw,72px); }
+.welcomeTop,.welcomeBottom { display:flex; align-items:center; justify-content:space-between; gap:18px; font-size:clamp(.65rem,1.2vw,.85rem); color:#b7b7b5; letter-spacing:.03em; }
+.welcomeTop { animation:introChrome 600ms 100ms both; }
+.welcomeBottom { animation:introChrome 600ms 160ms both; }
+.welcomeTop span:first-child { font-size:1.35rem; color:#f5f5f3; font-weight:600; letter-spacing:-.08em; }
+.welcomeCenter { align-self:center; justify-self:center; width:100%; text-align:center; }
+.welcomeOrbit { display:block; position:relative; width:28px; height:28px; margin:0 auto 20px; animation:introOrbit 1800ms cubic-bezier(.22,1,.36,1) both; }
+.welcomeOrbit i { position:absolute; inset:0; border:1px solid #a6b3ff; border-radius:50%; }
+.welcomeOrbit i:last-child { transform:scale(.45); background:#a6b3ff; }
+.welcomeWords { display:grid; overflow:hidden; padding:.12em 0 .18em; font-family:var(--font-display); font-size:clamp(2.9rem,10vw,10rem); font-weight:400; line-height:1.05; letter-spacing:-.07em; }
+.welcomeWords>span { grid-area:1/1; display:block; }
+.welcomeWords>span>span { color:#a6b3ff; }
+.welcomeGreeting { animation:introGreeting 3800ms cubic-bezier(.76,0,.24,1) both; }
+.welcomeIdentity { animation:introIdentity 3800ms cubic-bezier(.76,0,.24,1) both; }
+.welcomeSubline { margin:14px 0 0; color:#b7b7b5; font-size:clamp(.7rem,1.3vw,1rem); animation:introSubtitle 3800ms ease both; }
+.welcomeProgress { width:min(22vw,190px); height:1px; background:#555; overflow:hidden; }
+.welcomeProgress i { display:block; height:100%; background:#a6b3ff; transform-origin:left; animation:introProgress 2450ms linear both; }
+.welcomeSkip { position:absolute; right:var(--gutter); bottom:clamp(64px,11vh,120px); color:#fff; background:#272727; border:1px solid #777; border-radius:999px; padding:10px 18px; min-height:44px; pointer-events:auto; cursor:pointer; font-size:.8rem; }
+.welcomeSkip:focus-visible { outline-color:#a6b3ff; }
+@keyframes introChrome { from {opacity:0;transform:translateY(10px)} to {opacity:1;transform:none} }
+@keyframes introOrbit { 0% {opacity:0;transform:scale(.5) rotate(-90deg)} 30%,100% {opacity:1;transform:scale(1) rotate(0)} }
+@keyframes introGreeting { 0% {transform:translateY(115%);opacity:0} 15%,32% {transform:none;opacity:1} 44%,100% {transform:translateY(-115%);opacity:0} }
+@keyframes introIdentity { 0%,33% {transform:translateY(115%);opacity:0} 48%,66% {transform:none;opacity:1} 91%,100% {transform:translateY(-65%);opacity:0} }
+@keyframes introSubtitle { 0%,39% {opacity:0;transform:translateY(10px)} 54%,66% {opacity:1;transform:none} 90%,100% {opacity:0;transform:translateY(-12px)} }
+@keyframes introProgress { from {transform:scaleX(0)} to {transform:scaleX(1)} }
+@keyframes introCurtain { 0%,57% {transform:translateY(0);animation-timing-function:cubic-bezier(.76,0,.24,1)} 100% {transform:translateY(-105%)} }
+.introActive .heroV3Name>span { animation:heroHandoff 950ms 2350ms cubic-bezier(.22,1,.36,1) both; }
+.introActive .heroV3Name>span:nth-child(2) { animation-delay:2430ms; }
+.introActive .heroV3Kicker { animation:heroHandoff 750ms 2280ms var(--ease-editorial) both; }
+.introActive .heroV3Descriptor,.introActive .heroV3Work { animation:heroHandoff 800ms 2570ms var(--ease-editorial) both; }
+.introActive .heroV3Portrait img { animation:portraitHandoff 1100ms 2200ms var(--ease-editorial) both; }
+.introActive .heroV3Bottom { animation:heroHandoff 650ms 2760ms var(--ease-editorial) both; }
+.introHeader .navbar { animation:heroHandoff 850ms 2540ms var(--ease-editorial) both; }
+@keyframes heroHandoff { from {transform:translateY(35px);opacity:0} to {transform:none;opacity:1} }
+@keyframes portraitHandoff { from {clip-path:inset(12% 0 0 0);opacity:.2;transform:scale(.96)} to {clip-path:inset(0);opacity:1;transform:none} }
+@media(max-width:600px) { .welcomeBottom { gap:8px; } .welcomeBottom>span:last-child { text-align:right; } .welcomeWords { font-size:clamp(2.7rem,10vw,5.5rem); } }
+@media(prefers-reduced-motion:reduce) {
+  .welcomeSequence { display:none!important; }
+  .introActive .heroV3Name>span,.introActive .heroV3Kicker,.introActive .heroV3Descriptor,.introActive .heroV3Work,.introActive .heroV3Portrait img,.introActive .heroV3Bottom,.introHeader .navbar { animation:none!important;transform:none!important;opacity:1!important;clip-path:none!important; }
 }

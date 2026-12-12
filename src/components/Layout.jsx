@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { contact } from "../data/siteData";
 import ThemeToggle from "./ThemeToggle";
@@ -28,6 +28,22 @@ export default function Layout() {
   const dialog = useRef(null);
   const trigger = useRef(null);
   const location = useLocation();
+  const [initialKey] = useState(location.key);
+  const [welcome, setWelcome] = useState(() => {
+    if (location.pathname !== "/" || location.hash) return false;
+    try {
+      return !window.matchMedia("(prefers-reduced-motion: reduce)").matches &&
+        sessionStorage.getItem("portfolio-welcome-v3") !== "seen";
+    } catch { return false; }
+  });
+  const finishWelcome = useCallback(() => {
+    try { sessionStorage.setItem("portfolio-welcome-v3", "seen"); } catch { /* optional storage */ }
+    setWelcome(false);
+  }, []);
+  const introActive = welcome && location.key === initialKey;
+  useEffect(() => {
+    if (welcome && location.key !== initialKey) finishWelcome();
+  }, [welcome, location.key, initialKey, finishWelcome]);
   useEffect(() => { if (dialog.current?.open) dialog.current.close(); }, [location.key]);
   const closeMenu = () => dialog.current?.close();
   const focusContent = (event) => {
@@ -40,7 +56,7 @@ export default function Layout() {
   };
   return <>
     <a className="skipLink" href="#main-content" onClick={focusContent}>Skip to content</a>
-    <header className="siteHeader refinedHeader">
+    <header className={`siteHeader refinedHeader${introActive ? " introHeader" : ""}`}>
       <nav className="navbar" aria-label="Primary navigation">
         <NavLink className="brand" to="/">
           <span className="brandName">Brandon Aulac <span aria-hidden="true">©</span></span>
@@ -62,8 +78,8 @@ export default function Layout() {
       <nav aria-label="Mobile navigation"><NavigationLinks onNavigate={closeMenu} /></nav>
       <div className="menuUtility"><ThemeToggle /><a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={contact.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
     </dialog>
-    <WelcomeMark />
-    <div id="main-content" className="routeStage"><div key={location.pathname} className="routeArrival" aria-hidden="true" /><Outlet /></div>
+    {introActive && <WelcomeMark onFinish={finishWelcome} />}
+    <div id="main-content" className={`routeStage${introActive ? " introActive" : ""}`}>{location.key !== initialKey && <div key={location.pathname} className="routeArrival" aria-hidden="true" />}<Outlet /></div>
     <footer className="editorialFooter">
       <div className="editorialFooterInner">
         <p className="footerEyebrow">Get in touch</p>

@@ -26,7 +26,7 @@ Professional first, expressive second. Cinematic editorial composition inspired 
 ## Motion choreography
 | Effect | Behavior | Accessible alternative |
 |---|---|---|
-| Opening reveal | Once per session, ~0.6–1s; no artificial loading delay | Immediate content |
+| Opening reveal | Once per homepage session, ~3.8s choreographed greeting/name/curtain/hero handoff; skip immediately, no loading dependency | Immediate content |
 | Name marquee | Slow movement, scroll-responsive only if smooth | Static visible full name; pause control |
 | Portrait parallax | Modest transform, no layout shift | Static portrait |
 | Page transition | Curved/masked overlay, ~300–500ms | Instant or short fade |
@@ -43,3 +43,6 @@ Before hero implementation: owner provides high-resolution portrait and approves
 
 ## WP-2.3 visual revision (provisional)
 Dark charcoal hero with asymmetrical stacked name and prominent real portrait, concise descriptor and work CTA, compact rounded desktop navigation and full menu on every viewport. Paper/ink content sections, larger project image treatments and restrained blue accent. System/Helvetica typography provisional until a licensed self-hosted font is selected. Do not imply transparent portrait integration until an appropriate asset is supplied. G2a requires owner review of actual desktop/mobile render.
+
+## Welcome revision
+Owner rejected initial 850ms overlay as abrupt. Revised sequence: masked greeting, name and subtitle, curved curtain and staggered hero entrance on a shared timeline. Skip button, Escape, keyboard focus and reduced-motion alternatives. Deep links bypass intro. Verify perceived continuity in browser before approval.

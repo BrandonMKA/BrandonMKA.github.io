@@ -92,3 +92,7 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Implementation decisions: CSS and native browser APIs; route arrival rather than delaying navigation for exit animation; inline thumbnails remain on touch/keyboard; reduced motion disables continuous and decorative motion. Welcome overlay is pointer-transparent and short, not a loading gate. Existing headshot remains provisional.
 - Verification: source review only; lint/build, session welcome, reduced motion, pause/resume, navigation/focus, pointer preview bounds, touch/scroll cleanup and performance remain pending. No gate closure or production deployment.
 - Next: WP-5.1 QA, accessibility, SEO, automated checks and accumulated verification.
+
+## Welcome choreography revision — 2026-12-12
+- Starting commit: e1572d2b0035ba38ac176ea70baf780f8b0826f0. Owner reported original 850ms welcome was boring, short and felt like a cut. Replaced with 3.8s coordinated sequence: greeting, name, subtitle, progress, curved curtain and staggered hero/header handoff. Suppressed initial competing route overlay and removed original hero entry timing. Skip button, Escape, focus-triggered skip, reduced-motion and timeout fallback; only first homepage entry per session, deep links bypass. No dependencies added.
+- Visual acceptance and actual browser timing still pending. Other route transitions unchanged. WP-4.1 remains Review. No production change.
