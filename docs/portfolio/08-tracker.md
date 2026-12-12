@@ -8,7 +8,7 @@ Remote source audit complete; baseline runtime verification pending. 0 of 12 pac
 |---|---|---|
 | WP-0.1 | Review | Remote source audit and branches verified; local baseline build/lint/audit/routes pending; screenshots waived |
 | WP-1.1 | In progress | Initial tokens, shell, mobile navigation and focus foundation implemented ahead of G0 at owner request; runtime verification and G1 approval pending |
-| WP-2.1 | Not started | Await G1 and portrait |
+| WP-2.1 | In progress | Portrait-led homepage prototype implemented at owner direction; existing portrait provisional, visual and runtime checks pending |
 | WP-2.2 | Not started | Await home foundation |
 | WP-3.1 | Not started | Await G2 and approved content |
 | WP-4.1 | Not started | Await G3 |
@@ -56,3 +56,10 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Owner rerun: config now loads; two errors (Reveal JSX component parameter unused; ThemeContext mixed exports), zero warnings.
 - Remediation: apply existing JSX naming convention to arguments as well as variables; extract shared context and hook into theme.js; provider module exports only component, update consumer. No dependencies changed. Capitalized argument exemption is a temporary limitation of current JSX lint setup.
 - Verification pending: npm run lint and npm run build on updated branch. No gate closed.
+
+## Homepage implementation — 2026-12-12
+- Starting commit: 69d321427ac0b3c46ac89fe4908b9e689d0c4c03. Owner requested next work; no explicit clean lint/build result or G1 approval supplied. Proceed with reversible prototype, do not close gates.
+- Replaced homepage with portrait-led editorial hero, large static name, selected-work rows with real local images, experience and skills sections, journey disclosure and personal interests. Reused global contact footer; corrected ProjectCard description field.
+- Existing headshot is provisional; no image modification or new assets. Existing public experience records preserved pending current-role/title and résumé review. Intro CTA temporarily routes to Contact until About exists. Static name and thumbnail hover are preliminary; marquee, parallax and pointer previews deferred to WP-4.1.
+- Verification: source review only; local lint, build, route, desktop/mobile and reduced-motion checks outstanding. No new dependencies, no deployment, no gate closure.
+- Next: verify prototype and portrait, then WP-2.2 core pages and navigation.

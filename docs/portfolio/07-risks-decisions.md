@@ -50,3 +50,5 @@ ID; date; status; context; options; decision; rationale; consequences; affected 
 
 ## Verification issue — I-01
 ESLint configuration load failure resolved in owner rerun; remaining two lint findings addressed by argument naming exemption and context/provider separation. Await clean lint/build evidence. No dependency changes.
+
+- D-14 (provisional): use existing headshot in editorial homepage prototype pending owner approval; no external image or paid font. G1/G2 remain open. Static hero name pending motion package.

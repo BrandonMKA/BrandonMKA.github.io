@@ -37,7 +37,7 @@ export default function ProjectCard({ project, featured = false }) {
           </Link>
         </h3>
 
-        <p>{project.summary}</p>
+        <p>{project.shortDescription}</p>
 
         {project.technologies?.length > 0 && (
           <div className="tagList">
