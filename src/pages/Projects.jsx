@@ -26,7 +26,7 @@ export default function Projects() {
       </section>
       <p className="catalogCount" role="status">{visible.length} {visible.length===1?"project":"projects"}</p>
       <section className={`catalogItems catalogItems--${view}`} aria-label="Projects">
-        {visible.length ? visible.map(project => <WorkPreview key={project.slug} project={project} index={projects.indexOf(project)} />) :
+        {visible.length ? visible.map(project => <WorkPreview key={`${view}-${filter}-${project.slug}`} project={project} index={projects.indexOf(project)} />) :
           <div className="catalogEmpty"><h2>No projects match this filter.</h2><button type="button" className="secondaryButton" onClick={()=>setFilter("All")}>Show all projects</button></div>}
       </section>
     </main>

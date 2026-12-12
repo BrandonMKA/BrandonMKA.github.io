@@ -55,3 +55,6 @@ ESLint configuration load failure resolved in owner rerun; remaining two lint fi
 
 ## D-15 — Visual refinement
 Owner reported dissatisfaction after core-page prototype; insert WP-2.3 / G2a before case studies. Use dark editorial hero and minimal desktop navigation with full menu access, no external font service. Existing portrait provisional; design acceptance pending. No change to cost ceiling or chatbot sequencing.
+
+## D-16 — Motion implementation
+Use native CSS animations, IntersectionObserver and requestAnimationFrame instead of adding an animation library. Route arrival overlay is nonblocking; persistent marquee has pause control; pointer effects require fine mouse input and reduced-motion preference. Validate actual performance and motion behavior at G4/G5.

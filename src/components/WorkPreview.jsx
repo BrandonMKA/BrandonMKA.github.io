@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import FloatingPreview from "./FloatingPreview";
 import { getProjectPresentation } from "../data/projectPresentation";
 
 export default function WorkPreview({ project, index }) {
@@ -17,6 +18,7 @@ export default function WorkPreview({ project, index }) {
           <span className="catalogStack">{project.technologies.join(" · ")}</span>
         </div>
         <span className="catalogArrow" aria-hidden="true">↗</span>
+        <FloatingPreview src={presentation.cover} />
       </Link>
     </article>
   );

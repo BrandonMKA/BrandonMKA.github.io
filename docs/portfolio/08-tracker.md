@@ -12,7 +12,7 @@ Remote source audit complete; baseline runtime verification pending. 0 of 13 pac
 | WP-2.2 | In progress | Core routes, editorial pages and navigation implemented; owner review and runtime verification pending |
 | WP-2.3 | Review | Refined hero, navigation and page styling committed; owner visual acceptance and runtime checks pending |
 | WP-3.1 | Review | Catalog and three case studies implemented; content approval, G2/G2a and runtime checks outstanding |
-| WP-4.1 | Not started | Await G3 |
+| WP-4.1 | Review | Motion implementation committed; runtime, reduced-motion, touch and visual checks pending |
 | WP-5.1 | Not started | Await G4 |
 | WP-5.2 | Not started | Await QA |
 | WP-6.1 | Not started | Await G5 and owner approval |
@@ -85,3 +85,10 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Three existing projects only; Digital Scrapbook deferred pending approved public content. Workflow diagrams explicitly conceptual; no new measured outcomes claimed. Existing screenshots require permission/privacy review and captions require owner verification. No dependencies or paid services added.
 - Verification: source review only; local lint/build, direct links, filters, list/grid, gallery assets, responsive and accessibility checks pending. No production changes.
 - Next: WP-4.1 motion development, with accumulated review gates still open.
+
+## Advanced motion — 2026-12-12
+- Starting commit: 073aa039622a7fce541741c3c04e5b4f68f498d4. Owner requested next package; no explicit G2a/G3 acceptance or clean lint/build evidence. Continue reversible development only.
+- Added nonblocking session welcome overlay, curved route arrival sweep, animated hero typography, pauseable name marquee, bounded scroll portrait parallax, magnetic links with fixed hit targets, pointer-following local project previews, staggered native-dialog menu and catalog entry effects. Existing section reveals now keep content visible even before observer activation. No animation libraries or new paid services.
+- Implementation decisions: CSS and native browser APIs; route arrival rather than delaying navigation for exit animation; inline thumbnails remain on touch/keyboard; reduced motion disables continuous and decorative motion. Welcome overlay is pointer-transparent and short, not a loading gate. Existing headshot remains provisional.
+- Verification: source review only; lint/build, session welcome, reduced motion, pause/resume, navigation/focus, pointer preview bounds, touch/scroll cleanup and performance remain pending. No gate closure or production deployment.
+- Next: WP-5.1 QA, accessibility, SEO, automated checks and accumulated verification.

@@ -2,6 +2,8 @@ import { useEffect, useRef } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { contact } from "../data/siteData";
 import ThemeToggle from "./ThemeToggle";
+import MagneticLink from "./MagneticLink";
+import WelcomeMark from "./WelcomeMark";
 
 const navItems = [
   { to: "/", label: "Home", end: true },
@@ -60,13 +62,14 @@ export default function Layout() {
       <nav aria-label="Mobile navigation"><NavigationLinks onNavigate={closeMenu} /></nav>
       <div className="menuUtility"><ThemeToggle /><a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a><a href={contact.github} target="_blank" rel="noreferrer">GitHub ↗</a></div>
     </dialog>
-    <div id="main-content"><Outlet /></div>
+    <WelcomeMark />
+    <div id="main-content" className="routeStage"><div key={location.pathname} className="routeArrival" aria-hidden="true" /><Outlet /></div>
     <footer className="editorialFooter">
       <div className="editorialFooterInner">
         <p className="footerEyebrow">Get in touch</p>
         <div className="footerHeadline">
           <h2>Let&apos;s connect.</h2>
-          <NavLink to="/contact" className="circleAction">Contact <span aria-hidden="true">↗</span></NavLink>
+          <MagneticLink to="/contact" className="circleAction">Contact <span aria-hidden="true">↗</span></MagneticLink>
         </div>
         <div className="footerLinks">
           <a href={contact.github} target="_blank" rel="noreferrer">GitHub ↗</a>
