@@ -46,3 +46,8 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 - Changes: semantic palette and typography/spacing/motion tokens, editorial navigation/footer, native mobile dialog, skip link, focus treatment, lint command, duplicate slash asset path correction. Existing routes and content preserved. No new dependencies or services.
 - Verification: remote source and tree read only; build, lint, browser, dependency audit and accessibility tests not executed in this session. No claim of pass. Original baseline can be tested on archive/v1 in separate worktree. Screenshot evidence waived by owner (D-11).
 - Next: run baseline and new branch checks; review mobile/desktop foundation; address existing lint findings; obtain visual approval before full hero. No deployment or merge.
+
+## Verification follow-up — 2026-12-12
+- Owner ran lint locally: ESLint 9.39.5 aborted loading config at reactHooks.configs.flat.recommended (TypeError). Lockfile pins react-hooks 5.2.0.
+- Fix commit 52d9c1e: register hooks plugin and rules explicitly; capitalized/underscore variable exemption for JSX (does not detect all unused capitalized identifiers). No dependency changes.
+- Status: fix committed, rerun pending. Build result not supplied. WP-0.1 and WP-1.1 remain unverified; no release.
