@@ -104,3 +104,7 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 ## Route transition refinement — 2026-12-14
 - Owner reported choppy arrival-only transitions. Retain outgoing route until a single opaque curtain covers viewport; switch route and reset scroll under cover, then reveal destination. Native Web Animations API, 420ms cover + 640ms reveal, reduced-motion and unsupported-browser immediate fallback, timeout and interruption handling. No dependency changes. Welcome and marquee removal preserved.
 - Source review only; browser timing, focus, history, rapid navigation, hash links and local lint/build pending. WP-4.1 remains Review. No production deployment.
+
+## Reference-driven transition revision — 2026-12-14
+- Owner requested smoother transitions specifically referencing https://dennissnellenberg.com/contact. Replaced flat monogram wipe with original SVG curved curtain and destination label. Single requestAnimationFrame clock coordinates curtain geometry, outgoing/incoming content offset and route swap at full coverage; no arrival-only overlay. Restores known history scroll positions, retains reduced-motion fallback and interruption cleanup. No new dependencies.
+- Reference inspected as HTML/text, not live animation playback. Visual fidelity and smoothness require browser testing; no assertion of equivalent motion or verified performance. WP-4.1 remains Review. No production deployment.

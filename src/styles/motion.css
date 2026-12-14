@@ -72,7 +72,13 @@
   .introActive .heroV3Name>span,.introActive .heroV3Kicker,.introActive .heroV3Descriptor,.introActive .heroV3Work,.introActive .heroV3Portrait img,.introActive .heroV3Bottom,.introHeader .navbar { animation:none!important;transform:none!important;opacity:1!important;clip-path:none!important; }
 }
 
-/* A single opaque curtain bridges retained routes, without an arrival-only flash. */
-.navigationCurtain { position:fixed; inset:-5vh -1px; z-index:64; visibility:hidden; pointer-events:none; background:#171717; color:#f5f5f3; display:grid; place-items:center; border-radius:0; transform:translateY(110%); }
-.navigationCurtainMark { font-family:var(--font-display); font-size:clamp(2rem,5vw,4rem); letter-spacing:-.08em; font-weight:400; }
-.navigationCurtainMark>span { color:#a6b3ff; }
+/* Destination-led curved transition, independent of site theme. */
+.navigationCurtain { position:fixed; inset:0; z-index:70; visibility:hidden; pointer-events:none; color:#f5f5f3; display:grid; place-items:center; overflow:hidden; }
+.navigationCurtain svg { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.navigationCurtain path { fill:#171717; }
+.navigationCurtainTitle { position:relative; display:flex; align-items:center; justify-content:center; gap:clamp(12px,2vw,26px); max-width:85%; font-family:var(--font-display); font-size:clamp(2rem,5.8vw,6rem); line-height:1.02; letter-spacing:-.06em; text-align:center; }
+.navigationCurtainTitle i { width:clamp(7px,1vw,12px); aspect-ratio:1; flex:none; border-radius:50%; background:#a6b3ff; }
+.navigationCurtainTitle { opacity:0; }
+.routeStage[data-route-moving] { translate:0 var(--route-offset,0px); }
+.routeStage[data-route-moving] .revealVisible,.routeStage[data-route-moving] .catalogItem { animation:none; }
+@media(prefers-reduced-motion:reduce) { .routeStage[data-route-moving] { translate:none; } }

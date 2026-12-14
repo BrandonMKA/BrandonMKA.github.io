@@ -67,3 +67,6 @@ Owner feedback: too large and redundant with introduction. Remove continuous nam
 
 ## D-19 — Continuous route transition
 Replace arrival-only sweep with retained-route cover/swap/reveal timeline (~1.06s). Use a single charcoal curtain and small BA mark. Preserve native router history, direct routes and reduced-motion fallback. Owner visual acceptance pending.
+
+## D-20 — Curved destination-led transition
+Owner requested Dennis Snellenberg contact-page motion quality. Replace flat curtain/monogram with original SVG curve, destination label and coordinated content movement. Native frame clock, no additional dependencies. Supersedes D-19 visual treatment; verify performance and continuity.

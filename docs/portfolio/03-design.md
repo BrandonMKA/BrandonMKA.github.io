@@ -52,3 +52,6 @@ Owner found the oversized scrolling name redundant after the welcome and hero. R
 
 ## Route transition revision
 Retain the outgoing page until covered, switch destination and scroll position behind the curtain, reveal upward. Do not replay welcome or show full name between pages. Reduced motion bypasses animation. Verify history and interrupted navigation.
+
+## Reference-led transition revision (D-20)
+Use a flexible curved SVG curtain, destination name and coordinated content movement with one frame clock. Approximate 1.44s total; no repeated monogram or welcome. Inspired by reference, not copied implementation. Actual motion acceptance pending.

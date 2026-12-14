@@ -43,3 +43,6 @@ Verify hero leads directly to introduction on desktop/mobile, no scrolling name 
 
 ## Route transition regression (D-19)
 Check homepage to Work, project detail, About, Contact and menu routes; old content stays until covered, destination starts at top under cover; back/forward, rapid clicks, hash links, modified clicks, reduced motion and focus. Confirm no stuck curtain or duplicate welcome. Record actual browser results.
+
+## D-20 transition acceptance
+In addition to D-19 checks, inspect curved edge at desktop and mobile widths, no uncovered frame at route swap, destination label timing, no stale label/curtain after rapid navigation, history scroll restoration, and actual frame pacing in browser performance tools. Owner compares subjective motion with reference.
