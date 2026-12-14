@@ -100,3 +100,7 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 ## Homepage motion refinement — 2026-12-14
 - Owner disliked the oversized repeated scrolling name after welcome and hero. Removed marquee markup, continuous keyframes, pause toggle and associated state. Retained portrait parallax and existing intro; no replacement ticker. Updated R-02/R-09, design, roadmap and test expectations (D-18 supersedes marquee portion of D-16).
 - Verification: source review only; lint/build and browser continuity remain pending. WP-4.1 stays Review. No production change.
+
+## Route transition refinement — 2026-12-14
+- Owner reported choppy arrival-only transitions. Retain outgoing route until a single opaque curtain covers viewport; switch route and reset scroll under cover, then reveal destination. Native Web Animations API, 420ms cover + 640ms reveal, reduced-motion and unsupported-browser immediate fallback, timeout and interruption handling. No dependency changes. Welcome and marquee removal preserved.
+- Source review only; browser timing, focus, history, rapid navigation, hash links and local lint/build pending. WP-4.1 remains Review. No production deployment.

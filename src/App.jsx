@@ -1,5 +1,5 @@
-import { Route, Routes, useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { Route, Routes } from "react-router-dom";
+import RouteCurtain from "./components/RouteCurtain";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
@@ -10,22 +10,10 @@ import Experience from "./pages/Experience";
 import Resume from "./pages/Resume";
 import NotFound from "./pages/NotFound";
 
-function ScrollToTop() {
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "instant" });
-  }, [pathname]);
-
-  return null;
-}
-
 export default function App() {
   return (
-    <>
-      <ScrollToTop />
-
-      <Routes>
+    <RouteCurtain>{display => (
+      <Routes location={display}>
         <Route element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="projects" element={<Projects />} />
@@ -37,6 +25,6 @@ export default function App() {
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
-    </>
+    )}</RouteCurtain>
   );
 }

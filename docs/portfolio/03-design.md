@@ -29,7 +29,7 @@ Professional first, expressive second. Cinematic editorial composition inspired 
 | Opening reveal | Once per homepage session, ~3.8s choreographed greeting/name/curtain/hero handoff; skip immediately, no loading dependency | Immediate content |
 | Hero identity | Static name after initial entrance; no repeated scrolling banner | Static visible full name |
 | Portrait parallax | Modest transform, no layout shift | Static portrait |
-| Page transition | Curved/masked overlay, ~300–500ms | Instant or short fade |
+| Page transition | Continuous opaque curtain, ~420ms cover + 640ms reveal; route swap under cover | Instant or short fade |
 | Magnetic controls | Pointer-only transform; hit area unchanged | Normal button |
 | Project preview | Hover/focus preview bounded by viewport | Inline touch thumbnail and text |
 | Menu | Animated panel and staggered links | Keyboard dialog, escape, focus restoration |
@@ -49,3 +49,6 @@ Owner rejected initial 850ms overlay as abrupt. Revised sequence: masked greetin
 
 ## Name banner removal — 2026-12-14
 Owner found the oversized scrolling name redundant after the welcome and hero. Remove the marquee and its pause control entirely; the hero leads directly into the introduction. Retain existing welcome sequence and restrained portrait parallax with reduced-motion alternative. No replacement ticker.
+
+## Route transition revision
+Retain the outgoing page until covered, switch destination and scroll position behind the curtain, reveal upward. Do not replay welcome or show full name between pages. Reduced motion bypasses animation. Verify history and interrupted navigation.

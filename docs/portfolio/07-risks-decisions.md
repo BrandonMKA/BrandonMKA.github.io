@@ -64,3 +64,6 @@ Owner requested longer, seamless welcome; use 3.8s coordinated first-homepage se
 
 ## D-18 — Remove repeated name marquee (2026-12-14)
 Owner feedback: too large and redundant with introduction. Remove continuous name banner altogether; preserve welcome and main hero name. Supersedes marquee portion of D-16 and R-02/R-09 baseline. No additional dependencies or cost; browser review pending.
+
+## D-19 — Continuous route transition
+Replace arrival-only sweep with retained-route cover/swap/reveal timeline (~1.06s). Use a single charcoal curtain and small BA mark. Preserve native router history, direct routes and reduced-motion fallback. Owner visual acceptance pending.

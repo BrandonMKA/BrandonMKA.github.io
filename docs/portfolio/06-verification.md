@@ -40,3 +40,6 @@ Test ID | date | commit | environment | command/manual steps | expected | actual
 
 ## Revised homepage motion acceptance (D-18)
 Verify hero leads directly to introduction on desktop/mobile, no scrolling name banner or obsolete pause button, portrait parallax remains bounded and reduced-motion mode is static. Persistent animation pause requirements apply only if persistent effects are introduced later.
+
+## Route transition regression (D-19)
+Check homepage to Work, project detail, About, Contact and menu routes; old content stays until covered, destination starts at top under cover; back/forward, rapid clicks, hash links, modified clicks, reduced motion and focus. Confirm no stuck curtain or duplicate welcome. Record actual browser results.
