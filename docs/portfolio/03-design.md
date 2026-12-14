@@ -55,3 +55,6 @@ Retain the outgoing page until covered, switch destination and scroll position b
 
 ## Reference-led transition revision (D-20)
 Use a flexible curved SVG curtain, destination name and coordinated content movement with one frame clock. Approximate 1.44s total; no repeated monogram or welcome. Inspired by reference, not copied implementation. Actual motion acceptance pending.
+
+## D-21 compact rhythm and scrolling
+Reduce excessive blank areas: section padding 44–88px, intro 52–104px; shorter inner-page headings and footer spacing. Preserve purposeful whitespace and readable widths. Gentle wheel interpolation on coarse desktop mouse input only; touch/keyboard/reduced motion and nested scrolling remain native. No scroll hijacking via transformed document or virtual scroll container. Verify real input devices.

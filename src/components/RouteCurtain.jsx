@@ -66,6 +66,7 @@ export default function RouteCurtain({ children }) {
     const reset = () => {
       cancelAnimationFrame(frameId.current);
       node.style.visibility = "hidden";
+      node.removeAttribute("data-active");
       labelGroup.style.opacity = "0";
       clearStage();
       position.current = 0;
@@ -94,6 +95,7 @@ export default function RouteCurtain({ children }) {
       return;
     }
     if (preference.matches) {
+      window.dispatchEvent(new Event("portfolio:stop-scroll"));
       reset();
       // Avoid flushSync inside a React layout effect.
       queueMicrotask(() => { if (!cancelled) commit(); });
@@ -111,6 +113,8 @@ export default function RouteCurtain({ children }) {
     label.textContent = destinationLabel(location.pathname);
     labelGroup.style.opacity = "0";
     const start = node.style.visibility === "visible" ? position.current : 0;
+    window.dispatchEvent(new Event("portfolio:stop-scroll"));
+    node.setAttribute("data-active", "");
     node.style.visibility = "visible";
     paint(start);
     const began = performance.now();

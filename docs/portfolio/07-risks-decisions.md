@@ -70,3 +70,6 @@ Replace arrival-only sweep with retained-route cover/swap/reveal timeline (~1.06
 
 ## D-20 — Curved destination-led transition
 Owner requested Dennis Snellenberg contact-page motion quality. Replace flat curtain/monogram with original SVG curve, destination label and coordinated content movement. Native frame clock, no additional dependencies. Supersedes D-19 visual treatment; verify performance and continuity.
+
+## D-21 — Scroll and spacing refinement
+Owner requested smoother scrolling and less whitespace. Use modest desktop wheel interpolation with native fallbacks, compact spacing tokens and tighter content rhythm. No external dependencies. Precision input classification is heuristic; test physical mouse and trackpad before acceptance.

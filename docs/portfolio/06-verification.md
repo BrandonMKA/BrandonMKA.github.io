@@ -46,3 +46,6 @@ Check homepage to Work, project detail, About, Contact and menu routes; old cont
 
 ## D-20 transition acceptance
 In addition to D-19 checks, inspect curved edge at desktop and mobile widths, no uncovered frame at route swap, destination label timing, no stale label/curtain after rapid navigation, history scroll restoration, and actual frame pacing in browser performance tools. Owner compares subjective motion with reference.
+
+## D-21 scroll and spacing acceptance
+Test coarse wheel, precision trackpad, touch, keyboard, scrollbar dragging, nested scroll and PDF, anchor links, reduced motion and route interruption. Confirm no competing momentum after navigation, no overscroll trap, no horizontal overflow and no clipped content at 320–1440px. Owner reviews compact density on all core pages.

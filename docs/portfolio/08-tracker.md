@@ -108,3 +108,7 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 ## Reference-driven transition revision — 2026-12-14
 - Owner requested smoother transitions specifically referencing https://dennissnellenberg.com/contact. Replaced flat monogram wipe with original SVG curved curtain and destination label. Single requestAnimationFrame clock coordinates curtain geometry, outgoing/incoming content offset and route swap at full coverage; no arrival-only overlay. Restores known history scroll positions, retains reduced-motion fallback and interruption cleanup. No new dependencies.
 - Reference inspected as HTML/text, not live animation playback. Visual fidelity and smoothness require browser testing; no assertion of equivalent motion or verified performance. WP-4.1 remains Review. No production deployment.
+
+## Scroll and density refinement — 2026-12-14
+- Owner requested smoother scrolling and less whitespace. Added bounded wheel interpolation for coarse mouse-wheel gestures, leaving touch, keyboard, nested scroll areas, small precision gestures and reduced motion native. Route transitions cancel momentum. Trackpad detection is heuristic, not guaranteed. Reduced global section padding, inner-page headers, intro/footer spacing and project/case-study gaps; preserved content and typography hierarchy. No dependencies added.
+- Actual scroll feel, gesture classification, browser compatibility, spacing and route interactions require local verification. No production release.

@@ -1,0 +1,27 @@
+/* Compact editorial rhythm: keep intentional breathing room, remove oversized gaps. */
+.homeEditorialContainer,.editorialPage { width:min(calc(100% - 2 * var(--gutter)),1320px); }
+.editorialIndex { margin-bottom:20px; }
+.homeIntro h2,.editorialHeading { margin-bottom:26px; }
+.editorialSectionEnd { margin-top:28px; }
+.homeIntroDetails p { margin:0; }
+.homeIntroDetails { align-items:center; }
+.introCircle,.footerHeadline .circleAction { width:clamp(104px,10vw,142px); }
+.heroV3 { min-height:clamp(570px,calc(90svh - 88px),820px); }
+.heroV3Kicker { margin-bottom:clamp(20px,3vh,40px); }
+.heroV3Descriptor { margin-top:clamp(20px,3vh,36px); }
+.homeExperience .experienceEditorialGrid { gap:clamp(24px,4vw,64px); }
+.experienceEditorialItem { padding:18px 0; }
+.capabilityList article { padding:18px 0; }
+.homePersonal p { margin-bottom:0; }
+.footerHeadline { padding-bottom:24px; }
+.editorialFooter .footerLinks { padding:20px 0; }
+.editorialPageHeader > p:not(.editorialIndex) { margin-top:0; margin-bottom:0; }
+.editorialPageHeader h1 { margin-bottom:20px; }
+.caseEditorialHeader h1 { font-size:clamp(2.9rem,6.8vw,7rem); }
+.caseEditorialSection .editorialIndex { margin-top:8px; }
+@media(max-width:650px) {
+  .heroV3 { min-height:auto; padding-block:26px 16px; }
+  .homeIntroDetails { align-items:flex-start; }
+  .homeIntro h2,.editorialHeading { font-size:clamp(2.4rem,8vw,3.6rem); }
+  .editorialIndex { margin-bottom:16px; }
+}

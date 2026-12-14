@@ -1,4 +1,5 @@
 import { Route, Routes } from "react-router-dom";
+import SmoothScroll from "./components/SmoothScroll";
 import RouteCurtain from "./components/RouteCurtain";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
@@ -12,6 +13,8 @@ import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
+    <>
+    <SmoothScroll />
     <RouteCurtain>{display => (
       <Routes location={display}>
         <Route element={<Layout />}>
@@ -26,5 +29,6 @@ export default function App() {
         </Route>
       </Routes>
     )}</RouteCurtain>
+    </>
   );
 }
