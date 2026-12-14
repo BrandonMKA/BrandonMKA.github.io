@@ -73,3 +73,6 @@ Owner requested Dennis Snellenberg contact-page motion quality. Replace flat cur
 
 ## D-21 — Scroll and spacing refinement
 Owner requested smoother scrolling and less whitespace. Use modest desktop wheel interpolation with native fallbacks, compact spacing tokens and tighter content rhythm. No external dependencies. Precision input classification is heuristic; test physical mouse and trackpad before acceptance.
+
+## D-22 — Guided homepage scroll
+Owner explicitly requested section-to-section scrolling. Introduce opt-out guided desktop mode, bounded easing and chapter rail; long content remains scrollable, no mandatory snapping on case studies, mobile or reduced motion. Supersedes D-21 wheel-only behavior on homepage. Verify actual gestures before acceptance.

@@ -58,3 +58,6 @@ Use a flexible curved SVG curtain, destination name and coordinated content move
 
 ## D-21 compact rhythm and scrolling
 Reduce excessive blank areas: section padding 44–88px, intro 52–104px; shorter inner-page headings and footer spacing. Preserve purposeful whitespace and readable widths. Gentle wheel interpolation on coarse desktop mouse input only; touch/keyboard/reduced motion and nested scrolling remain native. No scroll hijacking via transformed document or virtual scroll container. Verify real input devices.
+
+## Guided homepage chapters (D-22)
+Owner prefers cinematic chapter navigation. Default guided mode on eligible desktop pointer devices; scroll gesture moves to next/previous chapter where near boundaries; preserve ordinary reading scroll in long chapters and mobile/keyboard/reduced-motion behavior. Active chapter rail provides direct jumps and free-scroll toggle. Do not add full-height whitespace to shorter chapters.

@@ -5,6 +5,7 @@ import Reveal from "../components/Reveal";
 import JourneyTimeline from "../components/JourneyTimeline";
 import MagneticLink from "../components/MagneticLink";
 import FloatingPreview from "../components/FloatingPreview";
+import ChapterScroll from "../components/ChapterScroll";
 import HeroMotion from "../components/HeroMotion";
 import { getProjectPresentation } from "../data/projectPresentation";
 
@@ -12,6 +13,7 @@ export default function Home() {
   const featured = projects.filter(project => project.featured);
   return (
     <main className="editorialHome">
+      <ChapterScroll />
       <HeroMotion>
       <section className="portraitHero heroV3" aria-labelledby="hero-name">
         <div className="heroV3Inner">
@@ -90,7 +92,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="editorialSection homePersonal">
+        <section id="outside-work" className="editorialSection homePersonal">
           <p className="editorialIndex">05 / Outside work</p>
           <Reveal><h2 className="editorialHeading">More than technology.</h2><p>Formula 1, fitness, travel, reading, volleyball and volunteering are some of the things I enjoy outside of work.</p></Reveal>
         </section>

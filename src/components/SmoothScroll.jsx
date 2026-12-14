@@ -11,7 +11,7 @@ export default function SmoothScroll() {
       cancelAnimationFrame(frame);
       frame = 0; expected = null; last = 0;
     };
-    const blocked = () => document.querySelector("dialog[open], .welcomeSequence, .navigationCurtain[data-active]");
+    const blocked = () => document.querySelector("dialog[open], .welcomeSequence, .navigationCurtain[data-active], .editorialHome[data-chapter-scroll]");
     const tick = now => {
       if (!media.matches || blocked()) { stop(); return; }
       const dt = last ? Math.min(40, now-last) : 16.7;

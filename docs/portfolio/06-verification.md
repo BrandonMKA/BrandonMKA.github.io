@@ -49,3 +49,6 @@ In addition to D-19 checks, inspect curved edge at desktop and mobile widths, no
 
 ## D-21 scroll and spacing acceptance
 Test coarse wheel, precision trackpad, touch, keyboard, scrollbar dragging, nested scroll and PDF, anchor links, reduced motion and route interruption. Confirm no competing momentum after navigation, no overscroll trap, no horizontal overflow and no clipped content at 320–1440px. Owner reviews compact density on all core pages.
+
+## D-22 guided scroll acceptance
+Test single wheel/trackpad gesture, no unintended double chapter skip, reverse direction, long work and experience sections, final footer, rail jump/toggle, pointer/keyboard interruption, reduced motion and touch, route navigation, and no added whitespace/overflow. Verify free mode and other routes. Record actual browser evidence.

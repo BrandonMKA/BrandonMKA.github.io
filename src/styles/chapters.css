@@ -1,0 +1,14 @@
+/* Guided homepage chapters; no forced viewport heights or virtual scrolling. */
+.chapterRail { position:fixed; right:clamp(5px,1.1vw,18px); top:50%; transform:translateY(-50%); z-index:40; display:flex; flex-direction:column; align-items:center; gap:1px; padding:6px 3px; border:1px solid #7775; border-radius:30px; background:var(--background); color:var(--text-strong); }
+.chapterRail button { width:26px; height:30px; padding:0; display:grid; place-items:center; border:0; background:transparent; color:inherit; cursor:pointer; }
+.chapterRail button>span { width:6px;height:6px;border:1px solid currentColor;border-radius:50%;transition:height .3s var(--ease-editorial),background-color .3s; }
+.chapterRail button[aria-current] > span { height:18px; border-radius:8px; background:var(--accent);border-color:var(--accent); }
+.chapterRail .chapterMode { font-size:9px; width:auto; padding:0 4px; font-weight:600; }
+.editorialHome[data-chapter-scroll] .editorialSection { scroll-margin-top:88px; }
+@media(min-width:900px) and (prefers-reduced-motion:no-preference) {
+  .editorialHome .homeIntro { position:relative; }
+  .editorialHome .homeIntroMain.revealVisible { animation:chapterContent 850ms var(--ease-editorial) both; }
+  @keyframes chapterContent { from { transform:translateY(24px); } to { transform:none; } }
+}
+@media(max-width:899px),(prefers-reduced-motion:reduce) { .chapterRail { display:none; } }
+.routeStage[data-route-moving] .chapterRail,.introActive .chapterRail { visibility:hidden; }

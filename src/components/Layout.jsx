@@ -80,7 +80,7 @@ export default function Layout() {
     </dialog>
     {introActive && <WelcomeMark onFinish={finishWelcome} />}
     <div id="main-content" className={`routeStage${introActive ? " introActive" : ""}`}><Outlet /></div>
-    <footer className="editorialFooter">
+    <footer id="homepage-contact" className="editorialFooter">
       <div className="editorialFooterInner">
         <p className="footerEyebrow">Get in touch</p>
         <div className="footerHeadline">
