@@ -2,15 +2,6 @@
 .magneticLink { position:relative; }
 .magneticContent { display:grid; place-items:center; gap:4px; transform:translate(var(--magnet-x,0px),var(--magnet-y,0px)); transition:transform 180ms var(--ease-editorial); }
 .heroV3Portrait { transform:translateY(var(--portrait-shift,0px)); }
-.nameMarqueeBand { position:relative; background:#222323; color:#f5f5f3; padding:14px 0 52px; overflow:hidden; border-top:1px solid #555; }
-.nameMarqueeWindow { overflow:hidden; }
-.nameMarqueeTrack { display:flex; width:max-content; animation:nameLoop 32s linear infinite; }
-.nameMarqueeGroup { display:block; flex:none; white-space:pre; font-family:var(--font-display); font-size:clamp(3.6rem,9vw,9rem); line-height:1; letter-spacing:-.06em; padding-right:.28em; }
-.nameMarqueeGroup b { color:#a6b3ff; font-weight:400; }
-@keyframes nameLoop { to { transform:translateX(-50%); } }
-.marqueeToggle { position:absolute; bottom:6px; right:var(--gutter); min-height:44px; border:1px solid #777; background:#222323; color:#f5f5f3; border-radius:999px; padding:7px 14px; cursor:pointer; font-size:.75rem; }
-.marqueeToggle:focus-visible { outline-color:#a6b3ff; }
-.heroMotion[data-paused="true"] .nameMarqueeTrack,.nameMarqueeBand:focus-within .nameMarqueeTrack,.nameMarqueeBand:hover .nameMarqueeTrack { animation-play-state:paused; }
 .routeStage { position:relative; }
 .routeArrival { position:fixed; inset:0; z-index:60; pointer-events:none; background:var(--text-strong); border-radius:0 0 48% 48% / 0 0 16% 16%; animation:routeSweep 480ms var(--ease-editorial) forwards; }
 @keyframes routeSweep { from { transform:translateY(-12%); opacity:.9; } to { transform:translateY(-115%); opacity:0; visibility:hidden; } }
@@ -35,7 +26,7 @@
 .revealVisible { animation:sectionArrival 650ms var(--ease-editorial) both; animation-delay:var(--reveal-delay,0ms); }
 @keyframes sectionArrival { from { transform:translateY(16px); } to { transform:none; } }
 @media(prefers-reduced-motion:reduce) {
-  .welcomeSequence,.routeArrival,.nameMarqueeBand,.floatingPreview { display:none!important; }
+  .welcomeSequence,.routeArrival,.floatingPreview { display:none!important; }
   .magneticContent,.heroV3Portrait,.refinedMenu[open],.refinedMenu[open] .navLink,.catalogItem,.revealVisible,.heroV3Name>span,.heroV3Descriptor,.heroV3Work { animation:none!important;transform:none!important;opacity:1!important; }
 }
 

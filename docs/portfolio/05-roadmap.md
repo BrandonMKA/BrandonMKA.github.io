@@ -1,5 +1,5 @@
 # 05 — Delivery roadmap
-**Version:** 1.1 | **Status:** planned
+**Version:** 1.2 | **Status:** planned
 
 No fixed launch date; estimates are intentionally omitted pending audit. Each work package is a substantial coherent deliverable. Gates are evidence-based. All packages initially Not started.
 
@@ -11,7 +11,7 @@ No fixed launch date; estimates are intentionally omitted pending audit. Each wo
 | P2 / WP-2.2 | Navigation and all core routes, About/Experience/Contact/résumé | WP-2.1 | R-03,07,08,14 / G2 |
 | P2 / WP-2.3 | Visual refinement: cohesive hero, typography, navigation, spacing and representative pages; owner visual acceptance | WP-2.2 | R-01,02,03,11,12 / G2a |
 | P3 / WP-3.1 | Work index, filters, list/grid, case study template, migrate verified project content and images | G2, G2a, content audit | R-05,06,10,24 / G3 |
-| P4 / WP-4.1 | Motion system, entrance, transitions, parallax, marquee, magnetic controls, project previews and menu | G3 | R-09,11,12,13 / G4 |
+| P4 / WP-4.1 | Motion system, entrance, transitions, parallax, magnetic controls, project previews and menu | G3 | R-09,11,12,13 / G4 |
 | P5 / WP-5.1 | Accessibility, responsive/browser QA, performance, security, SEO, regression tests | G4 | R-11–14,17–19 |
 | P5 / WP-5.2 | Cloudflare preview, free-plan verification, local assets, DNS plan, rollback rehearsal | WP-5.1 | R-15,16,19 / G5 |
 | P6 / WP-6.1 | Owner-approved domain purchase, DNS/TLS, production deployment and smoke tests | G5, owner approval | R-08,14–16,19 / G6 |

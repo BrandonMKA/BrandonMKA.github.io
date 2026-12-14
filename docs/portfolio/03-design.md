@@ -19,7 +19,7 @@ Professional first, expressive second. Cinematic editorial composition inspired 
 | imagery | Original owner-approved portraits; project-specific screenshots and diagrams |
 
 ## Page specifications
-**Home:** short first-visit Hello reveal (nonblocking, skip/reduced-motion), full viewport portrait with large scrolling name, minimal navigation, location (if approved) and accurate professional descriptor. Light introduction with magnetic About button. Selected work uses large rows with cursor-following actual preview on desktop; touch uses visible thumbnails. Experience highlights verified roles and results; skills grouped by capability; dark contact footer with optional small portrait and links.
+**Home:** choreographed first-visit Hello reveal (nonblocking, skip/reduced-motion), full viewport portrait with prominent static name, minimal navigation, location (if approved) and accurate professional descriptor. Light introduction with magnetic About button. Selected work uses large rows with cursor-following actual preview on desktop; touch uses visible thumbnails. Experience highlights verified roles and results; skills grouped by capability; dark contact footer with optional small portrait and links.
 
 **About:** editorial headline, approved additional portrait(s), professional journey, education, values, interests and future goals. No invented personal details. **Experience:** clear chronology, verified dates, impact and technologies, résumé access. **Work:** list/grid switch, category filters, project previews and clear direct links; default list on desktop and readable card layout on mobile. **Case study:** name, summary, actual screenshots, motivation, role, stack, architecture when relevant, challenges, results and limitations, GitHub/demo links, next project. **Contact:** clear email or approved contact channel, LinkedIn/GitHub/résumé; no contact form required initially.
 
@@ -27,7 +27,7 @@ Professional first, expressive second. Cinematic editorial composition inspired 
 | Effect | Behavior | Accessible alternative |
 |---|---|---|
 | Opening reveal | Once per homepage session, ~3.8s choreographed greeting/name/curtain/hero handoff; skip immediately, no loading dependency | Immediate content |
-| Name marquee | Slow movement, scroll-responsive only if smooth | Static visible full name; pause control |
+| Hero identity | Static name after initial entrance; no repeated scrolling banner | Static visible full name |
 | Portrait parallax | Modest transform, no layout shift | Static portrait |
 | Page transition | Curved/masked overlay, ~300–500ms | Instant or short fade |
 | Magnetic controls | Pointer-only transform; hit area unchanged | Normal button |
@@ -46,3 +46,6 @@ Dark charcoal hero with asymmetrical stacked name and prominent real portrait, c
 
 ## Welcome revision
 Owner rejected initial 850ms overlay as abrupt. Revised sequence: masked greeting, name and subtitle, curved curtain and staggered hero entrance on a shared timeline. Skip button, Escape, keyboard focus and reduced-motion alternatives. Deep links bypass intro. Verify perceived continuity in browser before approval.
+
+## Name banner removal — 2026-12-14
+Owner found the oversized scrolling name redundant after the welcome and hero. Remove the marquee and its pause control entirely; the hero leads directly into the introduction. Retain existing welcome sequence and restrained portrait parallax with reduced-motion alternative. No replacement ticker.

@@ -61,3 +61,6 @@ Use native CSS animations, IntersectionObserver and requestAnimationFrame instea
 
 ## D-17 — Welcome pacing
 Owner requested longer, seamless welcome; use 3.8s coordinated first-homepage sequence with immediate skip and reduced-motion bypass. Supersedes original short welcome timing; no change to cost ceiling. Visual review pending.
+
+## D-18 — Remove repeated name marquee (2026-12-14)
+Owner feedback: too large and redundant with introduction. Remove continuous name banner altogether; preserve welcome and main hero name. Supersedes marquee portion of D-16 and R-02/R-09 baseline. No additional dependencies or cost; browser review pending.

@@ -37,3 +37,6 @@ If severe navigation, content, privacy, cost or availability failure: disable as
 
 ## Evidence format
 Test ID | date | commit | environment | command/manual steps | expected | actual | pass/fail/blocked | evidence path | follow-up. Keep evidence free of secrets and unnecessary personal data.
+
+## Revised homepage motion acceptance (D-18)
+Verify hero leads directly to introduction on desktop/mobile, no scrolling name banner or obsolete pause button, portrait parallax remains bounded and reduced-motion mode is static. Persistent animation pause requirements apply only if persistent effects are introduced later.

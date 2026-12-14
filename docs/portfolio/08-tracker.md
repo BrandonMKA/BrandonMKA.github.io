@@ -96,3 +96,7 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 ## Welcome choreography revision — 2026-12-12
 - Starting commit: e1572d2b0035ba38ac176ea70baf780f8b0826f0. Owner reported original 850ms welcome was boring, short and felt like a cut. Replaced with 3.8s coordinated sequence: greeting, name, subtitle, progress, curved curtain and staggered hero/header handoff. Suppressed initial competing route overlay and removed original hero entry timing. Skip button, Escape, focus-triggered skip, reduced-motion and timeout fallback; only first homepage entry per session, deep links bypass. No dependencies added.
 - Visual acceptance and actual browser timing still pending. Other route transitions unchanged. WP-4.1 remains Review. No production change.
+
+## Homepage motion refinement — 2026-12-14
+- Owner disliked the oversized repeated scrolling name after welcome and hero. Removed marquee markup, continuous keyframes, pause toggle and associated state. Retained portrait parallax and existing intro; no replacement ticker. Updated R-02/R-09, design, roadmap and test expectations (D-18 supersedes marquee portion of D-16).
+- Verification: source review only; lint/build and browser continuity remain pending. WP-4.1 stays Review. No production change.
