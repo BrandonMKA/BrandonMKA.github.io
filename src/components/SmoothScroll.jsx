@@ -11,13 +11,13 @@ export default function SmoothScroll() {
       cancelAnimationFrame(frame);
       frame = 0; expected = null; last = 0;
     };
-    const blocked = () => document.querySelector("dialog[open], .welcomeSequence, .navigationCurtain[data-active], .editorialHome[data-chapter-scroll]");
+    const blocked = () => document.querySelector("dialog[open], .welcomeSequence, .navigationCurtain[data-active]");
     const tick = now => {
       if (!media.matches || blocked()) { stop(); return; }
       const dt = last ? Math.min(40, now-last) : 16.7;
       last = now;
       target = limit(target);
-      position += (target-position)*(1-Math.exp(-dt/85));
+      position += (target-position)*(1-Math.exp(-dt/115));
       const done = Math.abs(target-position)<.65;
       if (done) position = target;
       expected = Math.round(position);
@@ -40,7 +40,7 @@ export default function SmoothScroll() {
       const delta=event.deltaY*(event.deltaMode===1?16:event.deltaMode===2?window.innerHeight:1);
       event.preventDefault();
       if (!frame) { position=window.scrollY; target=position; last=0; }
-      target=limit(target+delta*.92);
+      target=limit(target+delta);
       if (!frame) frame=requestAnimationFrame(tick);
     };
     const onScroll = () => {

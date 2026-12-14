@@ -1,12 +1,12 @@
 /* Compact editorial rhythm: keep intentional breathing room, remove oversized gaps. */
 .homeEditorialContainer,.editorialPage { width:min(calc(100% - 2 * var(--gutter)),1320px); }
 .editorialIndex { margin-bottom:20px; }
-.homeIntro h2,.editorialHeading { margin-bottom:26px; }
-.editorialSectionEnd { margin-top:28px; }
+.homeIntro h2,.editorialHeading { margin-bottom:34px; }
+.editorialSectionEnd { margin-top:36px; }
 .homeIntroDetails p { margin:0; }
 .homeIntroDetails { align-items:center; }
 .introCircle,.footerHeadline .circleAction { width:clamp(104px,10vw,142px); }
-.heroV3 { min-height:clamp(570px,calc(90svh - 88px),820px); }
+.heroV3 { min-height:clamp(570px,calc(96svh - 88px),880px); }
 .heroV3Kicker { margin-bottom:clamp(20px,3vh,40px); }
 .heroV3Descriptor { margin-top:clamp(20px,3vh,36px); }
 .homeExperience .experienceEditorialGrid { gap:clamp(24px,4vw,64px); }

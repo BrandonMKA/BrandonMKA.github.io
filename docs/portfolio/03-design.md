@@ -61,3 +61,6 @@ Reduce excessive blank areas: section padding 44–88px, intro 52–104px; short
 
 ## Guided homepage chapters (D-22)
 Owner prefers cinematic chapter navigation. Default guided mode on eligible desktop pointer devices; scroll gesture moves to next/previous chapter where near boundaries; preserve ordinary reading scroll in long chapters and mobile/keyboard/reduced-motion behavior. Active chapter rail provides direct jumps and free-scroll toggle. Do not add full-height whitespace to shorter chapters.
+
+## D-23 continuous flow
+Supersede guided wheel snapping with native continuous scroll and passive viewport-linked heading movement. Restore moderate whitespace, section padding 56–112px; no rail or forced scrolling. Keep reduced-motion static alternative. Contact information architecture remains open for owner review.

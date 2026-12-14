@@ -76,3 +76,6 @@ Owner requested smoother scrolling and less whitespace. Use modest desktop wheel
 
 ## D-22 — Guided homepage scroll
 Owner explicitly requested section-to-section scrolling. Introduce opt-out guided desktop mode, bounded easing and chapter rail; long content remains scrollable, no mandatory snapping on case studies, mobile or reduced motion. Supersedes D-21 wheel-only behavior on homepage. Verify actual gestures before acceptance.
+
+## D-23 — Continuous scrolling and balanced spacing
+Owner rejected stop/start guided scroll; remove chapter wheel interception and rail. Use passive scroll-linked section movement, moderate whitespace and native precision input. Supersedes D-22. Contact consolidation is proposed, not yet approved. Browser review pending.

@@ -52,3 +52,6 @@ Test coarse wheel, precision trackpad, touch, keyboard, scrollbar dragging, nest
 
 ## D-22 guided scroll acceptance
 Test single wheel/trackpad gesture, no unintended double chapter skip, reverse direction, long work and experience sections, final footer, rail jump/toggle, pointer/keyboard interruption, reduced motion and touch, route navigation, and no added whitespace/overflow. Verify free mode and other routes. Record actual browser evidence.
+
+## D-23 acceptance (supersedes D-22 guided tests)
+Verify continuous trackpad and wheel scrolling, no forced snapping or chapter rail, natural reverse scrolling, passive section movement without competing reveals, moderate spacing, touch and reduced motion, route cancellation and no clipping. Record actual browser evidence.
