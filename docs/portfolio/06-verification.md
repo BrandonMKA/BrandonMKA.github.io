@@ -55,3 +55,6 @@ Test single wheel/trackpad gesture, no unintended double chapter skip, reverse d
 
 ## D-23 acceptance (supersedes D-22 guided tests)
 Verify continuous trackpad and wheel scrolling, no forced snapping or chapter rail, natural reverse scrolling, passive section movement without competing reveals, moderate spacing, touch and reduced motion, route cancellation and no clipping. Record actual browser evidence.
+
+## G4b content and navigation verification
+Check direct /contact and /experience URLs, anchor arrival and focus, desktop/mobile contact on every page, Lab links, three showcase images, About chronology, résumé, no missing photo placeholders or unsupported demo claims. Owner verifies content and approves visual rhythm. Prior route tests updated to redirect expectations.

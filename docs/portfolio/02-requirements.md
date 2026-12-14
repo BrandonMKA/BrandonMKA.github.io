@@ -10,11 +10,11 @@ Priority: M = mandatory for foundation release; L = later assistant release; S =
 |---|---|---|---|
 | R-01 | M | Professional personal brand; Dennis Snellenberg as inspiration, not clone | Owner approves original design; broad technology identity; no false title |
 | R-02 | M | Portrait-led hero with static name typography | Approved real portrait, readable name, no repeated scrolling name banner; static reduced-motion alternative |
-| R-03 | M | Core navigation | Home, Work, About, Experience, Contact and résumé accessible within two interactions; keyboard and touch supported |
+| R-03 | M | Core navigation | Home, Work, About (including Experience), Lab, shared contact footer and résumé accessible within two interactions; keyboard and touch supported |
 | R-04 | M | Homepage sections | Hero, introduction, selected work, experience, capabilities and contact present |
 | R-05 | M | Work catalog | All approved projects listed; responsive list/grid and category filters with meaningful empty state |
 | R-06 | M | Project case studies | Each includes overview, role, stack, implementation, challenges, outcomes/limitations, links where available |
-| R-07 | M | About and Experience | Accurate career history, education and interests; date and metric claims verified by owner |
+| R-07 | M | About including Experience | Accurate career history, education and interests; date and metric claims verified by owner |
 | R-08 | M | Contact and résumé | Approved public links, working PDF hosted on own domain; no required account |
 | R-09 | M | Motion | Opening reveal, parallax, page transitions, magnetic controls, project previews, section reveals; no blocked reading or interaction |
 | R-10 | M | Project-specific visuals | Data diagrams only on relevant work; real screenshots or clearly labeled illustrations |

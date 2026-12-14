@@ -64,3 +64,6 @@ Owner prefers cinematic chapter navigation. Default guided mode on eligible desk
 
 ## D-23 continuous flow
 Supersede guided wheel snapping with native continuous scroll and passive viewport-linked heading movement. Restore moderate whitespace, section padding 56–112px; no rail or forced scrolling. Keep reduced-motion static alternative. Contact information architecture remains open for owner review.
+
+## WP-4.2 revised content architecture
+Home: portrait, personal statement, actual project image showcases, professional impact, exploration, interests, shared contact footer. Work retains case studies. About includes career history and skills. Lab links exploration themes to existing projects. Contact and Experience legacy URLs redirect to relevant sections.

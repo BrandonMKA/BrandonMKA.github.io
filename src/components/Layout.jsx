@@ -2,15 +2,14 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { contact } from "../data/siteData";
 import ThemeToggle from "./ThemeToggle";
-import MagneticLink from "./MagneticLink";
+import ContactLink from "./ContactLink";
 import WelcomeMark from "./WelcomeMark";
 
 const navItems = [
   { to: "/", label: "Home", end: true },
   { to: "/projects", label: "Work" },
   { to: "/about", label: "About" },
-  { to: "/experience", label: "Experience" },
-  { to: "/contact", label: "Contact" },
+  { to: "/lab", label: "Lab" },
 ];
 
 function NavigationLinks({ onNavigate }) {
@@ -20,6 +19,7 @@ function NavigationLinks({ onNavigate }) {
         className={({ isActive }) => isActive ? "navLink active" : "navLink"}
         onClick={onNavigate}>{item.label}</NavLink>
     ))}
+    <ContactLink onNavigate={onNavigate}>Contact</ContactLink>
     <NavLink to="/resume" className="navLink" onClick={onNavigate}>Résumé</NavLink>
   </>;
 }
@@ -62,7 +62,7 @@ export default function Layout() {
           <span className="brandName">Brandon Aulac <span aria-hidden="true">©</span></span>
           <span className="brandRole">Data · Software · Technology</span>
         </NavLink>
-        <div className="navLinks desktopNavigation"><NavLink className="navLink" to="/projects">Work</NavLink><NavLink className="navLink" to="/about">About</NavLink><NavLink className="navLink" to="/contact">Contact</NavLink></div>
+        <div className="navLinks desktopNavigation"><NavLink className="navLink" to="/projects">Work</NavLink><NavLink className="navLink" to="/about">About</NavLink><NavLink className="navLink" to="/lab">Lab</NavLink><ContactLink>Contact</ContactLink></div>
         <button ref={trigger} className="menuTrigger" type="button" aria-haspopup="dialog"
           aria-controls="mobile-navigation" onClick={() => dialog.current?.showModal()}>
           <span className="menuTriggerLabel">Menu</span><span className="menuGlyph" aria-hidden="true"><i /><i /></span>
@@ -80,18 +80,18 @@ export default function Layout() {
     </dialog>
     {introActive && <WelcomeMark onFinish={finishWelcome} />}
     <div id="main-content" className={`routeStage${introActive ? " introActive" : ""}`}><Outlet /></div>
-    <footer id="homepage-contact" className="editorialFooter">
+    <footer id="homepage-contact" tabIndex={-1} className="editorialFooter" aria-labelledby="footer-title">
       <div className="editorialFooterInner">
-        <p className="footerEyebrow">Get in touch</p>
+        <p className="footerEyebrow">Have something in mind?</p>
         <div className="footerHeadline">
-          <h2>Let&apos;s connect.</h2>
-          <MagneticLink to="/contact" className="circleAction">Contact <span aria-hidden="true">↗</span></MagneticLink>
+          <h2 id="footer-title">Let&apos;s build something together.</h2>
+          <a href={`mailto:${contact.email}`} className="circleAction">Say hello <span aria-hidden="true">↗</span></a>
         </div>
+        <a className="footerEmail" href={`mailto:${contact.email}`}>{contact.email}</a>
         <div className="footerLinks">
           <a href={contact.github} target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href={contact.resume} target="_blank" rel="noreferrer">Résumé ↗</a>
-          <a href={`mailto:${contact.email}`}>Email ↗</a>
         </div>
         <div className="footerSignature"><span>© Brandon Aulac</span><span>Connecticut, USA</span></div>
       </div>

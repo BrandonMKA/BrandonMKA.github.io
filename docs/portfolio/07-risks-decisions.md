@@ -79,3 +79,6 @@ Owner explicitly requested section-to-section scrolling. Introduce opt-out guide
 
 ## D-23 — Continuous scrolling and balanced spacing
 Owner rejected stop/start guided scroll; remove chapter wheel interception and rail. Use passive scroll-linked section movement, moderate whitespace and native precision input. Supersedes D-22. Contact consolidation is proposed, not yet approved. Browser review pending.
+
+## D-24 — Content consolidation
+Footer is primary contact destination, About includes career history, Lab is explicitly exploratory. Preserve /contact and /experience as client-side redirects. Existing images only; photographs deferred. No fabricated demo or project evidence. Owner visual/content review pending.

@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import { flushSync } from "react-dom";
 import { projects } from "../data/siteData";
 
-const labels = { "/": "Home", "/projects": "Work", "/about": "About", "/experience": "Experience", "/contact": "Contact", "/resume": "Résumé" };
+const labels = { "/": "Home", "/projects": "Work", "/about": "About", "/experience": "Experience", "/contact": "Contact", "/resume": "Résumé", "/lab": "Lab" };
 const clamp = n => Math.min(1, Math.max(0, n));
 const smooth = n => { const t = clamp(n); return t*t*t*(t*(t*6-15)+10); };
 const COVER = 620;
@@ -87,12 +87,19 @@ export default function RouteCurtain({ children }) {
       const main = document.querySelector("main");
       if (main) { main.setAttribute("tabindex", "-1"); main.focus({preventScroll:true}); }
     };
-    if (location.key === current.current.key) { reset(); return; }
+    const anchor = () => {
+      if (!location.hash) return;
+      let id = location.hash.slice(1);
+      try { id = decodeURIComponent(id); } catch { /* malformed hash */ }
+      document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
+    };
+    if (location.key === current.current.key) { reset(); if(location.hash) { const id=requestAnimationFrame(anchor); return ()=>cancelAnimationFrame(id); } return; }
     if (location.pathname === current.current.pathname) {
       reset();
       current.current = location;
       setDisplay(location);
-      return;
+      const id=requestAnimationFrame(anchor);
+      return ()=>cancelAnimationFrame(id);
     }
     if (preference.matches) {
       window.dispatchEvent(new Event("portfolio:stop-scroll"));

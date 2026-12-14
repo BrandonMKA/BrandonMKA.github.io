@@ -35,3 +35,6 @@ Local optimized AVIF/WebP where supported with suitable fallback; responsive siz
 
 ## WP-3.1 inventory update
 Three existing case studies migrated: ai-procurement, sleep-journal, f1-analysis. Existing local images preserved; sleep journal cover now uses the interface screenshot rather than logo in the catalog/case study. Presentation captions and conceptual flows live in src/data/projectPresentation.js. Verify accuracy, image contents and rights before release. Digital Scrapbook remains unpublished.
+
+## WP-4.2 content backlog
+Owner will supply photographs later. No empty placeholders. Digital Scrapbook case study requires verified public scope, ownership, screenshots, architecture, tests and limitations. Demo videos require recordings; interactive F1 requires licensed/verified data. Lab is exploration topics only. Verify résumé, employment dates and automation metric before production.

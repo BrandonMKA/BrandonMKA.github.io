@@ -1,10 +1,8 @@
 import { Link } from "react-router-dom";
-import { experience, projects, skills } from "../data/siteData";
+import { projects } from "../data/siteData";
 import { profile } from "../data/profile";
 import Reveal from "../components/Reveal";
-import JourneyTimeline from "../components/JourneyTimeline";
 import MagneticLink from "../components/MagneticLink";
-import FloatingPreview from "../components/FloatingPreview";
 import ChapterScroll from "../components/ChapterScroll";
 import HeroMotion from "../components/HeroMotion";
 import { getProjectPresentation } from "../data/projectPresentation";
@@ -39,9 +37,9 @@ export default function Home() {
         <section id="introduction" className="editorialSection homeIntro">
           <p className="editorialIndex">01 / Introduction</p>
           <Reveal className="homeIntroMain">
-            <h2>I enjoy solving problems where technology and data meet.</h2>
+            <h2>Making complex systems simpler.</h2>
             <div className="homeIntroDetails">
-              <p>I&apos;m Brandon, a Computer Science and Engineering graduate and {profile.currentRole} at {profile.currentCompany}. I enjoy making complex workflows simpler and building tools that are useful in the real world.</p>
+              <p>I&apos;m Brandon, a Computer Science and Engineering graduate and {profile.currentRole} at {profile.currentCompany}. My work brings together data quality, automation and software development to make information more useful and workflows more reliable.</p>
               <MagneticLink to="/about" className="circleAction introCircle">Get to know me <span aria-hidden="true">↗</span></MagneticLink>
             </div>
           </Reveal>
@@ -50,15 +48,12 @@ export default function Home() {
         <section className="editorialSection homeSelected" aria-labelledby="selected-work">
           <div className="sectionTopline"><p className="editorialIndex">02 / Selected work</p><span>Software · Cloud · Data</span></div>
           <Reveal><h2 id="selected-work" className="editorialHeading">Things I&apos;ve built.</h2></Reveal>
-          <div className="editorialWorkList">
+          <div className="featuredShowcase">
             {featured.map((project, index) => (
               <article className="editorialWorkItem" key={project.slug}>
                 <Link className="editorialWorkLink" to={`/projects/${project.slug}`}>
-                  <span className="workIndex">{String(index + 1).padStart(2, "0")}</span>
-                  <div className="workText"><h3>{project.title.trim()}</h3><p>{project.type} <span aria-hidden="true">·</span> {project.category}</p></div>
-                  <div className={`workThumbnail workThumbnail--${project.slug}`}><img src={project.image} alt="" loading="lazy" /></div>
-                  <span className="workArrow" aria-hidden="true">↗</span>
-                  <FloatingPreview src={getProjectPresentation(project).cover} />
+                  <div className={`showcaseMedia catalogMedia--${project.slug}`}><img src={getProjectPresentation(project).cover} alt={getProjectPresentation(project).coverAlt} loading="lazy" /></div>
+                  <div className="showcaseInfo"><div><p className="showcaseMeta">{String(index+1).padStart(2,"0")} / {project.category} · {project.type}</p><h3>{project.title.trim()}</h3><p>{project.shortDescription}</p><p className="showcaseStack">{project.technologies.join(" · ")}</p></div><span className="workArrow" aria-hidden="true">↗</span></div>
                 </Link>
               </article>
             ))}
@@ -67,34 +62,22 @@ export default function Home() {
         </section>
 
         <section className="editorialSection homeExperience" aria-labelledby="experience-heading">
-          <p className="editorialIndex">03 / Experience</p>
-          <Reveal><h2 id="experience-heading" className="editorialHeading">Work that shaped me.</h2></Reveal>
+          <p className="editorialIndex">03 / Professional impact</p>
+          <Reveal><h2 id="experience-heading" className="editorialHeading">Work that makes a difference.</h2></Reveal>
           <div className="experienceEditorialGrid">
-            <div className="impactFeature"><span>Selected achievement / 01</span><strong>40<span>%</span></strong><p>Improvement to an enterprise PowerShell automation workflow.</p><Link to="/experience">Explore my experience ↗</Link></div>
-            <div className="experienceEditorialList">
-              <article className="experienceEditorialItem"><p>{profile.currentDates}</p><h3>{profile.currentRole}</h3><span>{profile.currentCompany}</span><p>{profile.currentSummary}</p></article>
-              {experience.map(item => (
-                <article key={item.role} className="experienceEditorialItem">
-                  <p>{item.dates}</p><h3>{item.role}</h3><span>{item.company}</span><p>{item.summary}</p>
-                </article>
-              ))}
-            </div>
+            <div className="impactFeature"><span>Selected achievement / Automation</span><strong>40<span>%</span></strong><p>Improvement to an enterprise PowerShell automation workflow.</p></div>
+            <div className="impactStory"><h3>{profile.currentRole}</h3><p className="careerCompany">{profile.currentCompany} · {profile.currentDates}</p><p>{profile.currentSummary}</p><p>My focus is on making data workflows more dependable, understandable and efficient.</p><Link className="secondaryButton" to="/about#experience">Explore my experience ↗</Link></div>
           </div>
-          <details className="journeyDetails"><summary>Explore my journey</summary><JourneyTimeline /></details>
-          <div className="editorialSectionEnd"><Link className="secondaryButton" to="/experience">Full experience ↗</Link></div>
         </section>
-
         <section className="editorialSection homeCapabilities" aria-labelledby="capabilities-heading">
-          <p className="editorialIndex">04 / Capabilities</p>
-          <Reveal><h2 id="capabilities-heading" className="editorialHeading">Tools for the job.</h2></Reveal>
-          <div className="capabilityList">
-            {skills.map(group => <article key={group.title}><h3>{group.title}</h3><p>{group.values.join(" · ")}</p></article>)}
-          </div>
+          <p className="editorialIndex">04 / Exploration</p>
+          <Reveal><h2 id="capabilities-heading" className="editorialHeading">Always learning.</h2></Reveal>
+          <div className="explorationIntro"><p>{profile.direction}</p><Link className="secondaryButton" to="/lab">Visit the lab ↗</Link></div>
         </section>
 
         <section id="outside-work" className="editorialSection homePersonal">
           <p className="editorialIndex">05 / Outside work</p>
-          <Reveal><h2 className="editorialHeading">More than technology.</h2><p>Formula 1, fitness, travel, reading, volleyball and volunteering are some of the things I enjoy outside of work.</p></Reveal>
+          <Reveal><h2 className="editorialHeading">More than technology.</h2><p>Formula 1, fitness, travel, reading, volleyball and volunteering are some of the things I enjoy outside of work.</p><Link className="secondaryButton" to="/about">More about me ↗</Link></Reveal>
         </section>
       </div>
     </main>

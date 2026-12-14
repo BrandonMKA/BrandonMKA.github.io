@@ -1,8 +1,8 @@
 # 08 — Project tracker and session handoff
-**Version:** 1.0 | **As of:** 2026-12-12
+**Version:** 1.0 | **As of:** 2026-12-14
 
 ## Current state
-Remote source audit complete; baseline runtime verification pending. 0 of 13 packages verified complete. Owner authorized starting foundation work and waived screenshots. Development branch redesign/v2; main and archive/v1 at 9ac1000.
+Remote source audit complete; baseline runtime verification pending. 0 of 14 packages verified complete. Owner authorized starting foundation work and waived screenshots. Development branch redesign/v2; main and archive/v1 at 9ac1000.
 
 | Package | Status | Evidence / next action |
 |---|---|---|
@@ -13,7 +13,8 @@ Remote source audit complete; baseline runtime verification pending. 0 of 13 pac
 | WP-2.3 | Review | Refined hero, navigation and page styling committed; owner visual acceptance and runtime checks pending |
 | WP-3.1 | Review | Catalog and three case studies implemented; content approval, G2/G2a and runtime checks outstanding |
 | WP-4.1 | Review | Motion implementation committed; runtime, reduced-motion, touch and visual checks pending |
-| WP-5.1 | Not started | Await G4 |
+| WP-4.2 | Review | Content/navigation refinement committed; assets, claims and browser verification pending |
+| WP-5.1 | Not started | Await G4/G4b |
 | WP-5.2 | Not started | Await QA |
 | WP-6.1 | Not started | Await G5 and owner approval |
 | WP-7.1 | Deferred | Await foundation release |
@@ -120,3 +121,6 @@ Continue the Brandon Aulac portfolio redesign using the repository's `docs/portf
 ## Continuous scroll revision — 2026-12-14
 - Owner reported guided chapter scrolling still choppy and requested some whitespace restored and more natural flow. Replaced forced wheel interception, chapter rail and toggle with passive scroll-linked section motion; native precision gestures remain native, coarse wheel interpolation retained. Section padding now 56–112px, introduction 68–135px; no forced full-screen chapters. Removed independent reveal animations on homepage sections to avoid competing transforms. No dependencies.
 - Contact page retained pending owner decision; recommend differentiating dedicated contact content from shared footer or consolidating later. Content expansion recommendations are not implemented without verified public content. Browser and physical trackpad verification outstanding.
+
+## WP-4.2 — Content and information architecture — 2026-12-14
+Retried after failed write. Owner deferred photographs. Contact now same-page footer; legacy /contact redirects home footer. About contains career history and capabilities; legacy /experience redirects About experience. Home uses three screenshot-led showcases, concise impact and learning section. New Lab describes exploration topics and links real projects; no claims of completed new experiments. Existing photographs retained; no empty placeholders. Direct-anchor behavior adjusted. No runtime tests or gate acceptance yet. Next WP-5.1 QA; Digital Scrapbook, original videos, approved photos and data-backed demos await assets/verification.
