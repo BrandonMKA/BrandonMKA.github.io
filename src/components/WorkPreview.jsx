@@ -1,15 +1,15 @@
 import { Link } from "react-router-dom";
 import FloatingPreview from "./FloatingPreview";
+import ProjectVisual from "./ProjectVisual";
 import { getProjectPresentation } from "../data/projectPresentation";
 
-export default function WorkPreview({ project, index }) {
+export default function WorkPreview({ project }) {
   const presentation = getProjectPresentation(project);
   return (
     <article className="catalogItem">
       <Link className="catalogLink" to={`/projects/${project.slug}`}>
         <div className={`catalogMedia catalogMedia--${project.slug}`}>
-          <img src={presentation.cover} alt={presentation.coverAlt} loading="lazy" />
-          <span className="catalogMediaIndex" aria-hidden="true">{String(index + 1).padStart(2,"0")}</span>
+          <ProjectVisual project={project} />
         </div>
         <div className="catalogCopy">
           <p className="catalogMeta">{project.category} · {project.type}</p>
@@ -18,7 +18,7 @@ export default function WorkPreview({ project, index }) {
           <span className="catalogStack">{project.technologies.join(" · ")}</span>
         </div>
         <span className="catalogArrow" aria-hidden="true">↗</span>
-        <FloatingPreview src={presentation.cover} />
+        {presentation.cover && <FloatingPreview src={presentation.cover} />}
       </Link>
     </article>
   );

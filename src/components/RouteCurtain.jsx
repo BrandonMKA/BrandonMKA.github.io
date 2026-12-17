@@ -6,8 +6,8 @@ import { projects } from "../data/siteData";
 const labels = { "/": "Home", "/projects": "Work", "/about": "About", "/experience": "Experience", "/contact": "Contact", "/resume": "Résumé", "/lab": "Lab" };
 const clamp = n => Math.min(1, Math.max(0, n));
 const smooth = n => { const t = clamp(n); return t*t*t*(t*(t*6-15)+10); };
-const COVER = 620;
-const TOTAL = 1440;
+const COVER = 390;
+const TOTAL = 880;
 
 function destinationLabel(path) {
   return labels[path] ?? projects.find(p => path === `/projects/${p.slug}`)?.title.trim() ?? "Page";
@@ -56,7 +56,7 @@ export default function RouteCurtain({ children }) {
     const paint = p => {
       // p=0: below screen; p=1: full cover; p=2: above screen.
       position.current = p;
-      const top = 1100 - p*1220;
+      const top = p <= 1 ? 1100 - p * 1220 : -120 - (p - 1) * 1460;
       const bottom = top + 1440;
       const bend = Math.sin(Math.PI * (p % 1)) * 165;
       const upper = p <= 1 ? top - bend : top;
@@ -84,7 +84,8 @@ export default function RouteCurtain({ children }) {
       } else {
         window.scrollTo({ top: scrollPositions.current.get(location.key) ?? 0, behavior: "instant" });
       }
-      const main = document.querySelector("main");
+      const target = location.hash ? document.getElementById(location.hash.slice(1)) : null;
+      const main = target || document.querySelector("main");
       if (main) { main.setAttribute("tabindex", "-1"); main.focus({preventScroll:true}); }
     };
     const anchor = () => {
@@ -132,14 +133,14 @@ export default function RouteCurtain({ children }) {
       if (!swapped) {
         const progress = smooth(elapsed/COVER);
         paint(start + (1-start)*progress);
-        paintStage(-24*progress);
-        labelGroup.style.opacity = String(smooth((elapsed-180)/260));
-        labelGroup.style.transform = `translateY(${18*(1-smooth((elapsed-180)/320))}px)`;
+        paintStage(-12*progress);
+        labelGroup.style.opacity = String(smooth((elapsed-90)/200));
+        labelGroup.style.transform = `translateY(${18*(1-smooth((elapsed-90)/240))}px)`;
         if (elapsed >= COVER) {
           paint(1);
           swapped = true;
           commit();
-          paintStage(46);
+          paintStage(24);
           revealedAt = now;
         }
       } else {
@@ -147,7 +148,7 @@ export default function RouteCurtain({ children }) {
         // No separate arrival animation, pause, or independent easing reset.
         const progress = smooth(t);
         paint(1+progress);
-        paintStage(46*(1-smooth(t*1.18)));
+        paintStage(24*(1-smooth(t*1.18)));
         labelGroup.style.opacity = String(1-smooth(t/.42));
         labelGroup.style.transform = `translateY(${-20*smooth(t/.65)}px)`;
         if (t >= 1) { reset(); return; }

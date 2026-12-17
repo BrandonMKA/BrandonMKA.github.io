@@ -1,5 +1,11 @@
 // Editorial captions and simplified conceptual flows derived from existing case studies.
 export const projectPresentation = {
+  "f1-race-intelligence": {
+    visual: "architecture",
+    flowTitle: "Local-first data architecture",
+    steps: [["Ingest", "Historical providers and Python adapters"], ["Store", "DuckDB warehouse and local measurement archive"], ["Publish", "Validated snapshots and compressed browser partitions"], ["Explore", "React static application and offline analytics"]],
+    captions: []
+  },
   "ai-procurement": {
     cover: "/images/Enterprise-Procurement/QuoteReview_Home.png",
     coverAlt: "Procurement document review application home screen",

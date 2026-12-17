@@ -59,10 +59,10 @@ export default function Layout() {
     <header className={`siteHeader refinedHeader${introActive ? " introHeader" : ""}`}>
       <nav className="navbar" aria-label="Primary navigation">
         <NavLink className="brand" to="/">
-          <span className="brandName">Brandon Aulac <span aria-hidden="true">©</span></span>
-          <span className="brandRole">Data · Software · Technology</span>
+          <span className="brandName">Brandon Aulac</span>
+          <span className="brandRole">Data engineering & automation</span>
         </NavLink>
-        <div className="navLinks desktopNavigation"><NavLink className="navLink" to="/projects">Work</NavLink><NavLink className="navLink" to="/about">About</NavLink><NavLink className="navLink" to="/lab">Lab</NavLink><ContactLink>Contact</ContactLink></div>
+        <div className="navLinks desktopNavigation"><NavLink className="navLink" to="/projects">Work</NavLink><NavLink className="navLink" to="/about">About</NavLink><NavLink className="navLink" to="/lab">Lab</NavLink><NavLink className="navLink" to="/resume">Résumé</NavLink><ContactLink>Contact</ContactLink></div>
         <button ref={trigger} className="menuTrigger" type="button" aria-haspopup="dialog"
           aria-controls="mobile-navigation" onClick={() => dialog.current?.showModal()}>
           <span className="menuTriggerLabel">Menu</span><span className="menuGlyph" aria-hidden="true"><i /><i /></span>
@@ -82,9 +82,9 @@ export default function Layout() {
     <div id="main-content" className={`routeStage${introActive ? " introActive" : ""}`}><Outlet /></div>
     <footer id="homepage-contact" tabIndex={-1} className="editorialFooter" aria-labelledby="footer-title">
       <div className="editorialFooterInner">
-        <p className="footerEyebrow">Have something in mind?</p>
+        
         <div className="footerHeadline">
-          <h2 id="footer-title">Let&apos;s build something together.</h2>
+          <h2 id="footer-title">Let&apos;s connect.</h2>
           <a href={`mailto:${contact.email}`} className="circleAction">Say hello <span aria-hidden="true">↗</span></a>
         </div>
         <a className="footerEmail" href={`mailto:${contact.email}`}>{contact.email}</a>

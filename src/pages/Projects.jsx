@@ -6,13 +6,13 @@ const filters = ["All", ...new Set(projects.map(project => project.category))];
 
 export default function Projects() {
   const [filter, setFilter] = useState("All");
-  const [view, setView] = useState("list");
+  const [view, setView] = useState("grid");
   const visible = projects.filter(project => filter === "All" || project.category === filter);
   return (
     <main className="editorialPage workCatalog">
       <header className="editorialPageHeader">
-        <p className="editorialIndex">Selected work / 01</p>
-        <h1>Work with purpose<span className="editorialAccent">.</span></h1>
+        <p className="editorialIndex">Selected work</p>
+        <h1>Engineering in practice<span className="editorialAccent">.</span></h1>
         <p>Selected projects across software, cloud applications and analytics. A closer look at the problem, the process and what I learned.</p>
       </header>
       <section className="catalogControls" aria-label="Project display options">
@@ -26,7 +26,7 @@ export default function Projects() {
       </section>
       <p className="catalogCount" role="status">{visible.length} {visible.length===1?"project":"projects"}</p>
       <section className={`catalogItems catalogItems--${view}`} aria-label="Projects">
-        {visible.length ? visible.map(project => <WorkPreview key={`${view}-${filter}-${project.slug}`} project={project} index={projects.indexOf(project)} />) :
+        {visible.length ? visible.map(project => <WorkPreview key={`${view}-${filter}-${project.slug}`} project={project} />) :
           <div className="catalogEmpty"><h2>No projects match this filter.</h2><button type="button" className="secondaryButton" onClick={()=>setFilter("All")}>Show all projects</button></div>}
       </section>
     </main>

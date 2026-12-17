@@ -67,3 +67,6 @@ Supersede guided wheel snapping with native continuous scroll and passive viewpo
 
 ## WP-4.2 revised content architecture
 Home: portrait, personal statement, actual project image showcases, professional impact, exploration, interests, shared contact footer. Work retains case studies. About includes career history and skills. Lab links exploration themes to existing projects. Contact and Experience legacy URLs redirect to relevant sections.
+
+## D-25 — Editorial technology identity
+Owner approved the reference-led direction: charcoal and warm off-white chapters, muted blue accents, statement-led hero with existing portrait, F1 Race Intelligence flagship architecture visual, screenshot-led secondary projects, process, professional impact and personal summary. Native scrolling with passive scroll-linked movement replaces wheel interpolation. Compact desktop links include résumé and footer contact. Original, not a replica of reference sites. Keep the case study gallery conditional until verified assets are supplied.

@@ -38,3 +38,6 @@ Three existing case studies migrated: ai-procurement, sleep-journal, f1-analysis
 
 ## WP-4.2 content backlog
 Owner will supply photographs later. No empty placeholders. Digital Scrapbook case study requires verified public scope, ownership, screenshots, architecture, tests and limitations. Demo videos require recordings; interactive F1 requires licensed/verified data. Lab is exploration topics only. Verify résumé, employment dates and automation metric before production.
+
+## D-25 flagship content update
+F1 Race Intelligence v2 case study derived from its main README and dated December 14, 2026 local audit values as quoted there. Architecture visual is conceptual and explicitly framed as local-first/release qualification. No screenshots, videos or live link supplied; add only after verification and permission. Earlier Formula 1 Pit Stop Analysis remains in Work. Owner must verify public professional claims and image rights; approved additional photography still deferred.

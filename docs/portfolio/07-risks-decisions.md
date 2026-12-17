@@ -82,3 +82,6 @@ Owner rejected stop/start guided scroll; remove chapter wheel interception and r
 
 ## D-24 — Content consolidation
 Footer is primary contact destination, About includes career history, Lab is explicitly exploratory. Preserve /contact and /experience as client-side redirects. Existing images only; photographs deferred. No fabricated demo or project evidence. Owner visual/content review pending.
+
+## D-25 — Approved cinematic editorial direction
+Use typography, full-width tonal chapters and authentic technical visuals rather than a repeated name or generic decorative UI. Remove wheel interception entirely; actual physical scroll feel remains an owner/browser review item. Add documented F1 Race Intelligence v2 as flagship, clearly separated from the earlier Tableau project, using a simplified architecture illustration until owner-approved screenshots arrive. No live demo or unsupported metrics. No new recurring costs or dependencies. Existing public pages unchanged until approved deployment.

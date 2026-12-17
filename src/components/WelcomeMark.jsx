@@ -33,9 +33,9 @@ export default function WelcomeMark({ onFinish }) {
               <span className="welcomeGreeting">Hello<span>.</span></span>
               <span className="welcomeIdentity">Brandon Aulac<span>.</span></span>
             </div>
-            <p className="welcomeSubline">Data · Software · Technology</p>
+            <p className="welcomeSubline">Data engineering · Automation · Analytics</p>
           </div>
-          <div className="welcomeBottom"><span>Connecticut, USA</span><span className="welcomeProgress"><i /></span><span>01 / Introduction</span></div>
+          <div className="welcomeBottom"><span>Connecticut, USA</span><span className="welcomeProgress"><i /></span></div>
         </div>
       </div>
       <button className="welcomeSkip" type="button" onClick={onFinish}>Skip intro <span aria-hidden="true">↗</span></button>

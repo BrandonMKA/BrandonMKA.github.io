@@ -58,3 +58,6 @@ Verify continuous trackpad and wheel scrolling, no forced snapping or chapter ra
 
 ## G4b content and navigation verification
 Check direct /contact and /experience URLs, anchor arrival and focus, desktop/mobile contact on every page, Lab links, three showcase images, About chronology, résumé, no missing photo placeholders or unsupported demo claims. Owner verifies content and approves visual rhythm. Prior route tests updated to redirect expectations.
+
+## D-25 visual and content regression
+Verify hero readability, full-width chapter bands, 320px to wide desktop widths, light/dark contrast, logo/navigation fit, image aspect ratios, three featured projects and four catalog cases, F1 architecture graphic and source link, no empty gallery, direct case URL, filters, keyboard/hash navigation, reduced motion, native coarse-wheel/precision scrolling, curtain fully clears viewport, back/forward, rapid route changes. F1 audit observations must remain qualified and the public release must not be implied. Owner reviews screenshots when available.

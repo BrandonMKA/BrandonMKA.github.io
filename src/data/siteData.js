@@ -58,6 +58,26 @@ export const experience = [
 
 export const projects = [
   {
+    slug: "f1-race-intelligence",
+    featured: true,
+    category: "Data",
+    type: "Data Engineering Platform",
+    title: "F1 Race Intelligence",
+    client: "Independent educational project",
+    shortDescription: "A local-first motorsport data platform that turns historical race and telemetry records into interactive analytical workspaces.",
+    overview: "Version 2 replaces the original hosted PostgreSQL/API-dependent design with a local DuckDB warehouse and static, partitioned delivery. It brings race results, lap timing, recorded telemetry and position measurements together in a research application. Public release remains pending source permissions and release qualification.",
+    problem: "Historical motorsport records have different coverage and sampling characteristics. The platform needs to make those records useful without silently filling missing observations, introducing inconsistent event identities or requiring recurring hosted infrastructure.",
+    role: ["Designed the end-to-end data platform and React application.", "Implemented Python ingestion adapters, warehouse operations and publication pipelines.", "Designed integrity checks, local review workflows and analytical workspaces."],
+    approach: ["Normalize historical source records into canonical events in DuckDB; retain local measurement archives separately.", "Use transactional ingestion, deterministic replacement and coverage-regression safeguards.", "Build immutable validated snapshots with per-file SHA-256 checksums and an atomic last-good pointer.", "Compress and partition measurement data for on-demand browser delivery; use React and Recharts for interactive analysis."],
+    challenges: ["Maintaining data provenance, coverage and validation across different providers.", "Controlling storage and delivery size while preserving meaningful telemetry observations.", "Separating recorded values, estimates and missing measurements.", "Qualifying public redistribution rights, recovery procedures and hosting before launch."],
+    results: ["A December 14, 2026 local audit recorded 196 validated race events and 216,270 archived lap records.", "The local analytical application includes race, telemetry, replay, strategy and research workspaces; availability depends on compatible event data.", "These are historical local review observations, not current coverage or production guarantees. Public deployment and complete historical telemetry coverage remain open."],
+    lessons: "A trustworthy analytical platform needs explicit coverage, deterministic data processing and verifiable publication. Next steps include release qualification, source-specific rights review and public deployment only after approval.",
+    technologies: ["Python", "DuckDB", "React", "Recharts", "GitHub Actions"],
+    github: "https://github.com/BrandonMKA/F1-Race-Intelligence",
+    documentation: "https://github.com/BrandonMKA/F1-Race-Intelligence/blob/main/README.md",
+    gallery: [],
+  },
+  {
     slug: "ai-procurement",
     featured: true,
     category: "Software",
@@ -198,7 +218,7 @@ export const projects = [
 
   {
     slug: "f1-analysis",
-    featured: true,
+    featured: false,
     category: "Data",
     type: "Analytics Project",
     title: "Formula 1 Pit Stop Analysis",
